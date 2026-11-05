@@ -1,0 +1,323 @@
+@p 20
+b. – Regiones Occidentales|454-469
+15. Gallia|454-467
+16. Belgium|467,468
+17. Hollandia|468,469
+c. – Regiones Septentrionales|469-475
+18. Britannia Maior|469-475
+19. Dania|475
+20. Norvegia|475
+21. Suecia|475
+d. – Regiones Centrales|475-482
+22. Austria|475-477
+23. Germania|477-480
+24. Helvetia|481
+25. Hungaria|481,482
+e. – Regiones Orientales|482,483
+26. Lituania|482
+27. Polonia|483
+28. Russia|483
+2. – In Asia:|
+a. – Asia Minor|484,485
+29. Babylonia|484
+30. Bythinia|484
+31. Cilicia|484
+32. Galatia|484
+33. Lydia|484
+34. Mesopotamia|484
+35. Palaestina|484,485
+36. Paphlagonia|485
+37. Pontus|485
+38. Syria|485
+b. – Asia Meridionalis|485-488
+39. Persia|485
+40. Indiae Orientales|486,487
+41. Indochina|487
+42. Siam|487
+43. Tunkin|487,488
+c. – Asia Centralis|488-490
+44. Sinae (China)|488,489
+45. Mongolia|490
+d. – Asia Orientalis|490
+46. Corea|490
+47. Iaponia|490
+48. Insulae Philippinae|490
+49. Mandchuria|490
+@p 21
+3. – In Africa:|
+a. – Africa Septentrionalis|490,491
+50. Aegyptus|490,491
+51. Algeria (Numidia)|491
+52. Tripolitania|491
+53. Tunisia (Byzachium)|491
+b. – Africa Occidentalis|491
+54. Dahomey|491
+55. Niger|491
+56. Senegambia|491
+c. – Africa Centralis|491,492
+57. Congo|491,492
+58. Victoria Nyanza|492
+d. – Africa Meridionalis|492
+59. Angola|492
+60. Natal|492
+61. Promontorium Bonae Spei|492
+e. – Africa Orientalis|492
+62. Aethiopia (Abissinia)|492
+63. Zanguebar (Zanzibar)|492
+f. – Africa Insularis|492,493
+64. Insulae Canarienses|492
+65. Insula Mauritii|492
+66. Insula Mayotta|492
+67. Insula Reunionis|493
+4. – In America:|
+a. – America Septentrionalis|493-495
+68. Canadà|493
+69. Status Foederati Americae Septentrionalis|493-495
+70. Terra Nova (New Foundland)|495
+b. – America Centralis|495,496
+71. Cuba|495
+72. Curaçao|495
+73. Haiti|495
+74. Jamaica|495
+75. Martiniquae|495
+76. Mexico|496
+77. Nicaragua|496
+78. Insula Dominica|496
+79. Respublica Sancti Dominici|496
+80. Respublica Sancti Salvatoris|496
+c. – America Meridionalis|496-499
+81. Aequator|496
+82. Argentina|497
+83. Bolivia|497
+@p 22
+84. Brasilia|497
+85. Cile|497
+86. Colombia|498
+87. Guyana Galliae|498
+88. Guyana Hollandiae (Surinam)|498
+89. Paraguay|498
+90. Perù|498
+91. Uruguay|498
+92. Venezuela|498,499
+5. – In Oceania:|
+93. Oceania Centralis|499
+94. Oceania Occidentalis|499
+95. Oceania Insularis|499
+6. – Plures Dioeceses in genere|499,500
+7. – Dioeceses Nullius in genere|500
+8. – Leges pro incertis locis|500
+9. – Ceterae leges particulares|500
+E. – TABELLA PERSONARUM, AD QUAS CODICIS IURIS CANONICI FONTES REFERUNTUR|501-572
+I. – Fontes, qui ad omnes personas physicas et morales referuntur|501,502
+1. Concilia Generalia|501
+2. Decreta Urbis et Orbis|501
+3. Decreta Generalia|502
+4. Ceterae leges universales|502
+II. – Clericorum personae physicae et morales, ad quas fontes referuntur|501-552
+1. Omnes Episcopi|501,502
+2. Omnes Praelati|502
+3. Omnes ecclesiarum Rectores|503
+4. Omnes Clerici|503
+5. Omnia Capitula Cathedralia|503
+6. Omnes Missionarii|503
+7. In Europa:|
+a. – Regiones Meridionales|503-523
+α. – Peninsula Balcanica cum insulis adiacentibus|503-506
+1. Albania|503
+2. Bosnia-Herzegovina|503
+3. Dalmatia|503,504
+4. Dardania|504
+5. Graecia seu Hellas|504,505
+6. Illyria|505
+7. Imperium Orientale seu Byzantinum|506
+8. Montenegro|506
+9. Rumenia|506
+β. – Peninsula Italica cum insulis adiacentibus|506-519
+10. Italia|506-519
+γ. – Peninsula Hispanica cum insulis adiacentibus|520-523
+11. Hispania|520-522
+12. Lusitania (Portugallia)|522,523
+@p 23
+b. – Regiones Occidentales|523-532
+13. Gallia|523-532
+14. Belgium|532
+15. Hollandia|532
+c. – Regiones Septentrionales|533-538
+16. Britannia Maior|533-538
+17. Norvegia|538
+18. Suecia|538
+d. – Regiones Centrales|539-543
+19. Austria|539
+20. Germania|539-542
+21. Helvetia|542
+22. Hungaria|542,543
+c. – Regiones Orientales|543
+23. Polonia|543
+24. Russia|543
+8. In Asia:|
+a. – Asia Minor|543,544
+25. Babylonia|543
+26. Cilicia|543
+27. Lydia|543
+28. Palaestina|543,544
+29. Syria|544
+b. – Asia Meridionalis|544-546
+30. Indiae Orientales|544,545
+31. Indochina|545
+32. Siam|545
+33. Tunkin|545,546
+c. – Asia Centralis|546
+34. Sinae (China)|546
+d. – Asia Orientalis|547
+35. Corea|547
+36. Iaponia|547
+37. Mandchuria|547
+9. In Africa:|
+a. – Africa Septentrionalis|547,548
+38. Aegyptus|547
+39. Algeria (Numidia)|548
+40. Tripolitania|548
+41. Tunisia (Byzachium)|548
+b. – Africa Centralis|548
+42. Congo|548
+c. – Africa Orientalis|548,549
+43. Aethiopia (Abissinia)|548,549
+@p 24
+10. In America:|
+a. – America Septentrionalis|549
+44. Canadà|549
+45. Status Foederati Americae Septentrionalis|549
+b. – America Centralis|549,550
+46. Haiti|549
+47. Jamaica|550
+48. Mexico|550
+49. Insula Dominica|550
+50. Respublica Sancti Dominici|550
+c. – America Meridionalis|550,551
+51. Aequator|550
+52. Bolivia|550
+53. Brasilia|550
+54. Cile|550
+55. Guyana Galliae|550
+56. Paraguay|550,551
+57. Perù|551
+11. In Oceania:|
+58. Oceania Centralis|551
+59. Oceania Occidentalis|552
+60. Oceania Insularis|552
+12. Ceterae leges speciales, quae ad Clericos referuntur|552
+III. – Religiosorum personae physicae et morales, ad quas fontes referuntur|551-562
+1. Omnes Religiosi|551
+2. Ordines non mendicantes|551
+3. Ordines mendicantes|551
+4. Omnes Moniales|551
+5. Moniales Ordinariis locorum subiectae|551
+6. Omnes Sorores|551
+7. Italiae Religiosi|551
+8. Parisien. Religiosi|552
+9. Ipren. Ordines non mendicantes|552
+10. Americae Septentrionalis Religiosi in Missionibus|552
+11. Ordo Canonicorum Regularium S. Augustini Congregationis SS. Salvatoris Lateranensis|552
+12. Ordo Praemonstratensis|552
+13. Ordo S. Benedicti|552-555
+14. Congregatio Monachorum Eremitarum Camaldulensium|555
+15. Congregatio Vallis Umbrosae|555
+16. Congregatio Silvestrina|555
+17. Congregatio Montis Oliveti|555
+18. S. Ordo Cisterciensis|555,556
+19. Ordo Carthusianorum|556
+20. Eremitae S. Petri de Pisis|556
+21. Ordo S. Basilii Magni|556
+22. Ordo Praedicatorum|556
+23. Ordo Fratrum Minorum|556,557
+24. Ordo Fratrum Minorum Conventualium|557,558
+@p 25
+25. Ordo Fratrum Minorum Capuccinorum|558
+26. Tertius Ordo Regularis S. Francisci|558
+27. Ordo Recollectorum S. Francisci|558
+28. Ordo Fratrum Eremitarum S. Augustini|558,559
+29. Ordo Fratrum Carmelitarum|559
+30. Ordo Fratrum Carmelitarum Discalceatorum|559
+31. Ordo SS. Trinitatis redemptionis captivorum|559
+32. Ordo B. M. V. de Mercede redemptionis captivorum|559
+33. Ordo Servorum B. M. V|559,560
+34. Ordo Minimorum|560
+35. Ordo Clericorum Regularium (Theatinorum)|560
+36. Congregatio Clericorum Regularium S. Pauli Barnabitarum|560
+37. Societas Iesu|560
+38. Ordo Clericorum Regularium a Somascha|560
+39. Ordo Hospitalarius S. Ioannis Hierosolymitanus|560
+40. Sanctimoniales Ordinis S. Clarae|561
+41. Moniales Tertii Ordinis S. Francisci|561
+42. Moniales Ordinis S. Ursulae|561
+43. Congregatio Oratorii S. Philippi Nerii|561
+44. Congregatio Presbyterorum Saecularium|561
+45. Congregatio Missionis (Lazaristae)|561
+46. Societas Parisiensis Missionum ad exteras gentes|561
+47. Congregatio Clericorum SS. Crucis et Passionis D. N. I. C|561
+48. Congregatio SS. Redemptoris|562
+49. Congregatio SS. Cordium Iesu et Mariae|562
+50. Congregatio Oblatorum B. M. V. Immaculatae|562
+51. Congregatio Oblatorum B. M. V|562
+52. Congregatio Presbyterorum a Pretiosissimo Sanguine|562
+53. Congregatio Presbyterorum a SSm̃o Sacramento|562
+54. Virgines Anglicanae|562
+55. Filiae Caritatis|562
+56. Sorores a Matre Dolorosa|562
+57. Ceterae leges speciales, quae ad Religiosos referuntur|562
+IV. – Laicorum personae physicae et morales, ad quas fontes referuntur|563-570
+1. Omnes fideles|563
+2. In Europa:|
+a. – Regiones Meridionales|563-566
+α. – Peninsula Balcanica cum insulis adiacentibus|563,564
+1. Bulgaria|563
+2. Dalmatia|563
+3. Graecia seu Hellas|563
+4. Illyria|563
+5. Imperium Orientale seu Byzantinum|563,564
+β. – Peninsula Italica cum insulis adiacentibus|564-566
+6. Italia|564-566
+γ. – Peninsula Hispanica cum insulis adiacentibus|566
+7. Hispania|566
+b. – Regiones Occidentales|566,567
+8. Gallia|566,567
+@p 26
+c. – Regiones Septentrionales|567
+9. Britannia Maior|567
+d. – Regiones Centrales|568
+10. Austria|568
+11. Germania|568
+12. Hungaria|568
+13. Waldenses|568
+3. In Asia:|
+14. Persia|568
+4. In Africa:|
+15. Algarbii|568
+16. Sarracenorum captivi|568
+17. Aegyptus|568
+5. Fidelium Associationes:|
+1. Tertii Ordines saeculares|568,569
+2. Confraternitates|569
+3. Sodalitia et Piae Uniones|569,570
+6. Ceterae leges speciales, quae ad Laicos referuntur|570
+V. – Orientalium Ecclesiae rituum personae, ad quas fontes referuntur|569-572
+1. Orientales Patriarchae|569
+2. Orientales Episcopi|569
+3. Orientales Delegati Ap|569
+4. Orientales Missionarii|569
+5. Orientales omnes|569,570
+6. Armeni|570
+7. Cophti|570
+8. Graeci|571
+9. Graeco-Rumeni|571
+10. Graeco-Rutheni|571
+11. Graeco-Melchitae|571
+12. Italo-Graeci|571
+13. Syri|572
+14. Syro-Chaldaei|572
+15. Syro-Maronitae|572
+16. Syro-Malabari|572
+17. Slavi|572
+18. Ceterae leges speciales, quae ad ritus orientales referuntur|572
+F. – INDEX ALPHABETICUS LOCORUM ET PERSONARUM, AD QUAS CODICIS IURIS CANONICI FONTES IN TAB. D ET E COLLECTI REFERUNTUR|573-620
+G. – TABELLA MATERIAE OMNIUM FONTIUM CODICIS IURIS CANONICI|621,622

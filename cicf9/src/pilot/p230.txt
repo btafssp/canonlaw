@@ -1,0 +1,78 @@
+#col 407
+#pl Bosnen. (Vrbosnen.)
+#n 2654
+#pl Tribunen.
+#n 738, 792
+#st 3 – Bulgaria
+#r c. 2, C. XXVII, q. 2
+#r c. 1, C. XXX, q. 3
+#r c. 3, C. XXX, q. 5
+#r c. 24, D. IV, <i>de cons.</i>
+#r c. un., X (IV, 12)
+#n 436, 925
+#pl Nicopolitana
+#n 4529
+#pl Philippopolitana
+#n 1276
+#pl Sophiae
+#n 1276, 4434, 4464, 4465, 4525, 4529, 4593, 4594
+#st 4 – Dalmatia
+#r c. 16, D. LXXXI
+#n 1150, 1792, 5544
+#pl Alben.
+#n 1833, 1836
+#pl Arben.
+#n 1640, 5314
+#pl Catharen.
+#n 851, 2577, 2590
+#pl Iadren.
+#r c. 3, D. L (?)
+#n 1794, 6356
+#pl Lissen.
+#n 428
+#pl Pharen.
+#n 1493, 2268, 2702, 4174, 5565
+#pl Ragusina
+#r c. 9, X (III, 4)
+#n 1405, 1510, 1758, 2727, 2894, 5503, 5554
+#pl Sebenicen.
+#n 6066
+#col 408
+#pl Spalaten.
+#n 1478, 2004, 2907, 4113, 4238, 4242, 4276, 4297, 4299, 6215
+#pl Tragurien.
+#r c. 15, X (III, 31)
+#n 2707, 2709
+#pl Veglen.
+#n 4335
+#st 5 – Dardania
+#r c. 15, D. XCVI
+#r c. 18, C. IX, q. 3
+#r c. 9, C. XVI, q. 3
+#r c. 1, C. XXV, q. 1
+#pl Scopien.
+#n 820, 1074, 4539, 4785
+#st 6 – Graecia <span class="rg">seu</span> Hellas
+#r c. 116, 117, C. I, q. 1
+#n 691
+#sb Archipelagus
+#n 725, 726
+#sb Chien.
+#n 1680, 1698, 3344
+#sb Naxien.
+#n 1699, 2535, 4498
+#sb Paros
+#n 4626
+#pl Sanctorien.
+#n 885, 977, 6161
+#pl Syren.
+#n 5545, 6024
+#pl Tinen.
+#n 2459, 5636
+#sb Corcyren.
+#n 789, 1013, 5234, 5910
+#sb Creten.
+#pl Agien.
+#n 2426
+#sb Cypri
+#r c. 19, C. XVI, q. 1

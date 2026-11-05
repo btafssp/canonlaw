@@ -1,0 +1,77 @@
+#col 409
+#sb Rhodos
+#pl Lerien.
+#n 261
+#sb Epiri
+#n 4765
+#sb Macedoniae
+#r c. 3, D. XXVI
+#r c. 18, 111, C. I, q. 1
+#n 18, 436
+#pl Acridana
+#n 27
+#pl Thessalonicen.
+#r c. 1, D. XXXII
+#r c. 6, D. XLV
+#r c. 19, D. LXIII
+#r c. 8, C. III, q. 6
+#sb Peloponnesos
+#pl Corinthiorum
+#r c. 116, C. I, q. 1
+#pl Mocarien.
+#n 1740
+#sb Tenos.
+#n 804
+#pl Salonitana
+#r c. 2, D. LXXIV
+#r c. 2, C. I, q. 6
+#r c. 40, C. VII, q. 1
+#r c. 109, C. XI, q. 3
+#r c. 1, X (I, 38)
+#sb Thessalia
+#n 22
+#sb Zacynthen.
+#n 940, 2471
+#st 7 – Illyria
+#n 432
+#pl Deaclina
+#r c. 43, 44, C. II, q. 7
+#pl Scardonen.
+#n 3232, 5330
+#col 410
+#st 8 – Imperium Orientale|<span class="rg">seu</span> Byzantinum
+#r c. 3, D. XII
+#r c. 7, 9, D. XXI
+#r c. 5, 10, D. XCVI
+#r c. 123, C. I, q. 1
+#r c. 6, C. II, q. 5
+#r c. 2, C. IV, q. 1
+#r c. 3, C. IV, q. 4
+#r c. 10, 21, C. IX, q. 3
+#r c. 35, C. XXIV, q. 1
+#r c. 6, X (I, 33)
+#n 25
+#pl Constantinopolitana
+#pl Concilium Constantinopolitanum quinisextum seu Trullanum <span class="rg">(a. 692)</span>
+Vide in Tabella C, n. III, 109.
+#r c. 5, D. XVII
+#r c. 4, 5, D. XXI
+#r c. 1, C. VII, q. 1
+#r c. 36, 37, C. XXIV, q. 1
+#r c. 4, ‡X I, 4)
+#r c. 2, X (I, 22)
+#r c. 9, X (II, 30)
+#r c. 10, X (III, 4)
+#n 27, 483, 516, 546, 555, 562, 691, 841, 845, 847, 993, 1015, 1060, 2492, 2566, 2567, 4444, 4470, 4547, 4596, 4607, 4780, 4784, 5974
+#st 9 – Montenegro
+#pl Antibaren.
+#n 419, 428, 809, 4608, 4609, 4675
+#st 10 – Servia
+#n 339, 436
+#st 11 – Rumenia
+#pl Bucarestien.
+#n 1117
+#pl Iassien.
+#n 1245
+#sb Moldaviae
+#n 854

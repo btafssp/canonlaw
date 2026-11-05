@@ -1,0 +1,93 @@
+#col 577
+#ix
+Arelaten., 457
+— Archiepiscopus, 524
+— Episcopus, 524
+— — Rostanus, 524
+Arequipae, 498
+Aretina, 415
+Argentina, 497
+Argentinen. (Argentoraten.), 478
+— Episcopus, 539
+— — Rudolphus, 540
+Arianen., 415
+Ariminen., 415
+— Episcopus, 509
+— — Castorius, 509
+Armacana, 474
+— Archiepiscopus, 538
+Armeni, 570
+— Patriarcha, 570
+— Costantinopolitani, 570
+— Omnes, 570
+Arvernen., 457
+Asculana (in Apulia), 416
+Asculana (in Piceno), 416
+— Episcopus, 509
+Asia, 484, 543, 568
+— Centralis, 488, 546, 560
+— Meridionalis, 485, 544
+— Minor, 484, 543
+— Orientalis, 490, 547
+Assisien. (Assisinaten.), 416
+— Episcopus, 509
+Associationes fidelium, 568
+Asten., 416
+Asturicen., 448
+— Episcopus, 520
+Atrebaten., 457
+— Episcopus, 524
+Atrien., 416
+Aturen., 457
+Audomaren., 457
+Augustae Praetoriae, 416
+Augustana, 478
+— Episcopus, 540
+Augustodunen., 457
+— Episcopus Siagrius, 524
+#col 578
+Aurelianen., 457
+— Episcopus, 524
+Aurien., 448
+— Episcopus, 520
+Austria, 475, 539, 557, 568
+— Episcopi, 539
+— Inferior, 475
+— Superior, 475
+Autissiodoren. vide Altissiodoren.
+Auxien. (Auxitana), 458
+— Archiepiscopus, 525
+Auximana, 416, 448
+Auxitana vide Auxien.
+Avae, 486
+Avenionen., 458
+Aversana, 416
+— Episcopus, 509
+#gap
+Babylonia, 484, 543
+Babylonen., 484
+— Episcopus Latinus, 543
+Badarum Ducatus, 478
+Baetica Provincia, 447, 520
+— — Episcopi, 520
+— — Provincia Ord. FF. M., 557
+— — — Ord. FF. Cap. 558
+Bahien., 497
+Baiocen., 458
+— Episcopus, 525
+Baionen., 458
+— Episcopus, 525
+Balcanica Peninsula, 405, 503, 563
+Balneariae vide <i>Nullius</i>
+Balneoregien., 416
+Baltimoren., 494
+— Archiepiscopus, 549
+Bambergen., 478
+— Episcopus, 540
+Bangaloren. (Mangaloren.), 486
+Bangkok, 487
+Barbastren., 448
+Barcinonen., 448
+Bardstownen., 494
+Baren., 417
+— Archiepiscopus, 509

@@ -1,0 +1,2560 @@
+#col 501
+#tabtitle E – TABELLA PERSONARUM AD QUAS CODICIS IURIS CANONICI FONTES REFERUNTUR
+#h2 I – FONTES, QUI AD OMNES PERSONAS PHYSICAS ET MORALES REFERUNTUR
+#h3 1 – CONCILIA GENERALIA
+Vide in Tabella C, n. IV, 1-20
+#h3 2 – DECRETA «URBIS ET ORBIS »
+Vide in Tabella D, n. I, 2
+#col 502
+#h3 3 – DECRETA GENERALIA
+Vide in Tabella D, n. I, 3
+#h3 4 – CETERAE LEGES EX ARGUMENTO VEL EX CONTEXTU UNIVERSALES REPERIUNTUR IN TABELLA B
+#h2 II – CLERICORUM PERSONAE PHYSICAE ET MORALES AD QUAS FONTES REFERUNTUR
+#h3 1 – OMNES EPISCOPI
+#r c. 5, D. XXXII
+#r c. 29, D. L
+#r c. 1, D. LIII
+#r c. 1, 21, D. LIV
+#r c. 4, D. LXVIII
+#r c. 1, 7, D. LXXV
+#r c. 2, D. XCIV
+#r c. 10, C. I, q. 7
+#r c. 4, C. III, q. 1
+#r c. 34, 39, 43, C. VII, q. 1
+#r c. 17, C. IX, q. 3
+#r c. 11, 27, C. XI, q. 3
+#r c. 5, 13, 21, 30, C. XVII, q. 4
+#r c. 5, C. XVIII, q. 2
+#r c. 25, C. XXIV, q. 3
+#r c. 10, C. XXX, q. 5
+#r c. 1, D. II, <i>de cons.</i>
+#n 36, 73, 74, 304, 308, 311, 314, 315, 319, 324, 333, 336, 358, 400, 443, 452, 461, 470, 485, 495, 502, 504, 524, 542, 549, 559, 560, 566, 602, 630, 648, 653, 666, 680, 687, 692, 702, 713, 1615, 1681, 1817, 2029, 2064, 2065, 2074, 2083, 4265, 4298, 4307, 4315, 4515, 6454
+#h3 2 – OMNES PRAELATI
+#r c. 2, X (III, 23)
+#r c. 11, X (III, 41)
+#r c. 16, 17, X (V, 31)
+#col 503
+#h3 3 – OMNES ECCLESIARUM RECTORES
+#r c. 4, C. II, q. 6
+#h3 4 – OMNES CLERICI
+#n 683
+#h3 5 – OMNIA CAPITULA CATHEDRALIA
+#n 1723
+#h3 6 – OMNES MISSIONARII
+#pl Orientis Missionarii
+#n 434
+#pl Omnes Vicarii Apostolici
+#n 4515
+#h3 7 – IN EUROPA
+#h4 a – REGIONES MERIDIONALES
+#h5 α – PENINSULA BALCANICA CUM INSULIS ADIACENTIBUS
+#st 1 – Albania
+#pl Albaniae Episcopi
+#n 1250
+#pl Dyrrachien. Vicarius Capit.
+#n 4810, 4811
+#pl Scodren. Episcopus
+#n 801, 4581
+#st 2 – Bosnia-Herzegovina
+#pl Bosniae Vicarius Ap.
+#n 4706, 4735
+#st 3 – Dalmatia
+#pl Dalmatiae Episcopi
+#r c. 16, D. LXXXI
+#pl Sabinus
+#pl Iadren. Episcopus
+#r c. 3, D. L (?)
+#pl Ragusinum Capitulum
+#r c. 9, X (III, 4)
+#col 504
+#pl Tragurien. Episcopus
+#r c. 15, X (III, 31)
+#n 2709
+#pl Tragurien. Capitulum
+#r c. 15, X (III, 31)
+#st 4 – Dardania
+#pl Dardaniae Episcopi
+#r c. 15, D. XCVI
+#r c. 18, C. IX, q. 3
+#r c. 9, C. XVI, q. 3
+#r c. 1, C. XXV, q. 1
+#pl Scopien. Archiepiscopus
+#n 1074, 4539
+#pl Scopien. Vicarius Ap.
+#n 4785
+#st 5 – Graecia <span class="rg">seu</span> Hellas
+#pl Helladis Episcopi
+#r c. 117, C. I, q. 1
+#sb Archipelagus
+#pl Archipelagi Missionarii
+#n 726
+#pl Sanctorien. Episcopus
+#n 885
+#sb Corcyra
+#pl Corcyren. Archiepiscopus
+#n 1013
+#sb Cyprus
+#pl Theodoretus
+#pl Cypri Episcopus
+#r c. 19, C. XVI, q. 1
+#sb Epirus
+#pl Epiri Praefectus Missionum
+#n 4765
+#sb Macedonia
+#pl Macedoniae Episcopi
+#r c. 3, D. XXVI
+#r c. 18, 111, C. I, q. 1
+#n 18
+#col 505
+#pl Eusebius
+#pl Macedoniae Episcopus
+#r c. 3, D. XXVI
+#pl Rufus
+#pl Macedoniae Episcopus
+#r c. 3, D. XXVI
+#pl Leo
+#pl Acridanus Episcopus
+#n 27
+#pl Anastasius
+#pl Thessalonicen. Episcopus
+#r c. 1, D. XXXII
+#r c. 6, D. XLV
+#r c. 19, D. LXIII
+#r c. 8, C. III, q. 6
+#pl Peloponnesos
+#pl Ioannes
+#pl Corinthiorum Episcopus
+#r c. 116, C. I, q. 1
+#sb Tenos
+#pl Tenos Missionarii
+#n 804
+#pl Salonitanus Episcopus
+#r c. 40, C. VII, q. 1
+#r c. 1, X (I, 38)
+#pl Natalis
+#pl Salonitanus Episcopus
+#r c. 2, D. LXXIV
+#pl Salonitani Clerici
+#r c. 109, C. XI, q. 3
+#sb Thessalia
+#pl Rufus
+#pl Thessaliae Episcopus
+#n 22
+#st 6 – Illyria
+#pl Paulus
+#pl Deaclinae Episcopus
+#r c. 43, 44, C. II, q. 7
+#col 506
+#st 7 – Imperium Orientale <span class="rg">seu</span> Byzantinum
+#pl Episcopi Constantinopoli convenientes
+#r c. 5, D. XVII
+#pl Constantinopolitanus Patriarcha
+#r c. 2, X (I, 22)
+#r c. 10, X (III, 4)
+#pl Constantinopolitanus Episcopus
+#r c. 4, 5, D. XXI
+#pl Michael
+#pl Constantinopolitanus Episcopus
+#n 27
+#pl Constantinopolitanus Vicarius Ap.
+#n 841, 847, 4607
+#pl Constantinopolitanus Vicarius
+#r c. 4, X (I, 4)
+#pl Constantinopolitani Clerici
+#r c. 36, 37, C. XXIV, q. 1
+#pl Anatolius
+#pl Constantinopolitanus Diaconus
+#r c. 1, C. VII, q. 1
+#st 8 – Montenegro
+#pl Antibaren. Archiepiscopus
+#n 809
+#st 9 – Rumenia
+#pl Iassien. Episcopus
+#n 1245
+#sb Moldavia
+#pl Moldaviae Praefectus Ap.
+#n 854
+#h5 β – PENINSULA ITALICA CUM INSULIS ADIACENTIBUS
+#st 10 – Italia
+#pl Italiae Episcopi
+#r c. 1, D. LXVII
+#r c. 21, C. II, q. 1
+#r c. 15, C. II, q. 7
+#col 507
+#r c. 6, C. III, q. 5
+#r c. 1, C. V, q. 6
+#r c. 2, C. XXXV, q. 5
+#r c. 21, D. I, <i>de cons.</i> (?)
+#n 331, 345, 363, 429, 508, 536, 609, 615, 650, 676, 1812, 2031
+#pl Italiae Clerici
+#n 609
+#sb Apulia
+#pl Apuliae Episcopi
+#r c. 7, D. IXI
+#sb Bruttii
+#pl Bruttiorum Episcopi
+#r c. 1, D. LV
+#sb Calabria
+#pl Calabriae Episcopi
+#r c. 7, D. LXI
+#r c. 28, X (II, 28) (?)
+#sb Campania
+#pl Campaniae Episcopi
+#r c. 61, D. I, <i>de poenit.</i>
+#r c. 4, D. V, <i>de cons.</i>
+#sb Lucania
+#pl Lucaniae Episcopi
+#r c. 5, D. XXXIII
+#r c. 1, D. XXXVI
+#r c. 59, D. L
+#r c. 1, D. LV
+#r c. 8, D. LXXVII
+#r c. 2, D. LXXXVIII
+#r c. 13, D. XCIII
+#r c. 2, D. XCV
+#r c. 6, 99, C. I, q. 1
+#r c. 1, C. XIV, q. 4
+#sb Sardinia
+#pl Sardiniae Episcopi
+#r c. 9, X (II, 24)
+#n 466, 467
+#col 508
+#sb Sicilia
+#pl Siciliae Episcopi
+#r c. 10, 11, C. III, q. 4
+#r c. 13, C. III, q. 9
+#r c. 52, C. XII, q. 2
+#r c. 1, C. XIV, q. 4
+#r c. 3, C. XXVII, q. 1 (?)
+#r c. 12, 13, D. IV, <i>de cons.</i>
+#pl Ioannes
+#pl Siciliae Episcopus
+#r c. 4, C. XXXI, q. 2
+#pl Petrus
+#pl Siciliae Subdiaconus
+#r c. 1, D. XXXI
+#sb Status Ecclesiasticus
+#pl Cardinalis Secretarius Status
+#n 711
+#pl Status Ecclesiastici Episcopi
+#n 383
+#sb Tuscia
+#pl Tusciae Episcopi
+#r c. 9, C. III, q. 5
+#r c. 4, D. V, <i>de cons.</i>
+#pl Acheruntinus Archiepiscopus
+#r c. 6, X (III, 3)
+#pl Alatrinus Episcopus
+#r c. 1, X (II, 10)
+#r c. 23, X (II, 24)
+#pl Aliphanus Episcopus
+#r c. 1, X (I, 41)
+#pl Amalphitani Archiepiscopi Suffraganei
+#r c. 17, C. XXXV, q. 2 et 3
+#pl Amerinus Episcopus
+#r c. 27, X (II, 24)
+#pl Aquileien. Patriarcha
+#n 384
+#pl Aquileien. Episcopus
+#r c. 1, D. LXXXVI
+#col 509
+#pl Ianuarius
+#pl Aquileien. Episcopus
+#r c. 21, C. I, q. 7.
+#pl Niceta
+#pl Aquileien. Episcopus
+#r c. 1, C. XXXIV, q. 1 et 2
+#pl Ariminen. Episcopus
+#r c. 4, X (III, 36)
+#pl Castorius
+#pl Ariminen. Episcopus
+#r c. 2, 6, C. XVIII, q. 2
+#pl Asculanus (in Piceno) Episcopus
+#r c. 8, X (III, 50) (?)
+#pl Assisien. (Assisinaten.) Episcopus
+#r c. 16, X (I, 31)
+#r c. 39, X (V, 39)
+#pl Aversanus Episcopus
+#r c. 6, X (III, 6)
+#pl Baren. Archiepiscopus
+#r c. 16, X (I, 11)
+#pl Beneventanus Episcopus
+#r c. 42, X (II, 20)
+#pl Beneventanus Archidiaconus
+#r c. 42, X (II, 20)
+#pl Beneventani Canonici
+#r c. 14, X (IV, 17)
+#pl Bobien. Episcopus
+#r c. 21, X (I, 6)
+#pl Bononien. Episcopus
+#r c. 5, X (I, 30)
+#r c. 11, X (II, 21)
+#r c. 17, X (V, 19)
+#r c. un., X (V, 29)
+#r c. 7, X (V, 36)
+#r c. 49, X (V, 39)
+#pl Brixien. Episcopus
+#r c. 9, X (I, 29)
+#r c. 5, X (I, 38)
+#col 510
+#r c. 3, X (II, 6)
+#r c. 5, X (II, 13)
+#r c. 20, X (III, 5)
+#r c. 7, X (III, 32)
+#r c. 14, X (III, 41)
+#r c. 25, X (IV, 1)
+#pl Vitalis
+#pl Brixien. Presbyter
+#r c. 4, C. XXX, q. 3
+#pl Calaritanus Episcopus
+#r c. 10, X (I, 9)
+#pl Ianuarius
+#pl Calaritanus Episcopus
+#r c. 9, D. L
+#r c. 29, D. LXXXI
+#r c. 1, D. XCV
+#r c. 40, C. XI, q. 1
+#r c. 120, D. IV, <i>de cons.</i>
+#pl Ioannes
+#pl Calaritanus Episcopus
+#r c. 5, D. LXXXIX
+#r c. 28, C. XXVII, q. 1
+#pl Venerius
+#pl Calaritanus Episcopus
+#r c. 14, C. XVI, q. 1
+#r c. 29, C. XXVII, q. 2 (?)
+#r c. 3, C. XXXV, q. 5
+#pl Calaritanum Capitulum
+#r c. 6, X (I, 5)
+#pl Calenen. Episcopus
+#n 5755
+#pl Calven. Episcopus
+#r c. 2, X (III, 9)
+#pl Capuanus Archidiaconus
+#r c. 19, X (I, 6)
+#pl Capuanum Capitulum
+#r c. 18, 19, X (I, 6)
+#pl Leo
+#pl Catanien. Episcopus
+#r c. 2, D. XXXII
+#col 511
+#pl Cephaluden. Episcopus
+#r c. 22, X (I, 29)
+#pl Comen. Inquisitor
+#n 78
+#pl Cumanen. Capitulum
+#r c. 50, X (I, 6)
+#pl Cusentinus Archiepiscopus
+#r c. 8, X (V, 12)
+#pl Derthonen. Episcopus
+#r c. 12, X (II, 13)
+#pl Derthonen. Capitulum
+#r c. 12, X (II, 13)
+#pl Eugubinus Episcopus
+#r c. 3, D. XCV
+#pl Decentius
+#pl Eugubinus Episcopus
+#n 19
+#pl Faventinus Episcopus
+#r c. 11, X (I, 9)
+#r c. 37, X (II, 20)
+#r c. 8, X (V, 31) (?)
+#pl Faventini Canonici
+#r c. 8, X (III, 28)
+#pl Ferentinus Episcopus
+#r c. 3, X (II, 8)
+#pl Ferrarien. Episcopus
+#r c. 8, X (III, 41)
+#r c. 3, X (III, 43)
+#r c. 7, X (IV, 19)
+#r c. 43, X (V, 39)
+#pl Firmanus Episcopus
+#r c. 24, X (II, 20)
+#pl Demetrius
+#pl Firmanus Clericus
+#r c. 15, C. XII, q. 2
+#pl Valerianus
+#pl Firmanus Clericus
+#r c. 15, C. XII, q. 2
+#col 512
+#pl Florentinus Archiepiscopus
+#n 367
+#pl Florentinus Episcopus
+#r c. 7, X (I, 33)
+#r c. 3, X (IV, 18)
+#r c. 6, X (IV, 19)
+#r c. 14, X (V, 34)
+#pl Genuen.
+Vide: <i>Ianuen.</i>
+#pl Graden. Patriarcha
+#r c. 2, X (V, 21)
+#r c. 16, X (V, 40)
+#pl Dominicus
+#pl Graden. Patriarcha
+#r c. 11, D. XXXII
+#pl Hydruntinus Archiepiscopus
+#r c. 9, X (I, 11)
+#pl Tanuen. Archiepiscopus
+#r c. 21, X (I, 6)
+#r c. 3, X (II, 21)
+#r c. 11, X (II, 23)
+#r c. 25, X (II, 24)
+#r c. 30, X (II, 28)
+#r c. 15, X (III, 5)
+#r c. 3, X (III, 28)
+#r c. 9, X (IV, 2)
+#r c. 4, X (IV, 4)
+#r c. 7, X (IV, 20)
+#r c. 10, X (V, 39)
+#pl Ianuen. Episcopus
+#n 577
+#pl Ianuen. Archidiaconus
+#r c. 7, X (IV, 20)
+#pl Imolen. Episcopus
+#r c. 26, X (I, 3)
+#pl Lauden. Episcopus
+#r c. 11, X (III, 8)
+#pl Lauden. Capitulum
+#r c. 11, X (III, 8)
+#col 513
+#pl Liparen. Episcopus
+#n 269, 272
+#pl Lucanus (Lucen.) Episcopus
+#r c. 19, X (II, 13)
+#r c. 18, X (II, 26)
+#r c. 2, X (III, 50)
+#r c. 4, X (IV, 6)
+#r c. 11, X (V, 12)
+#r c. 3, X (V, 25)
+#pl Lucani (Lucen.) Canonici
+#r c. 27, X (I, 6)
+#pl Lucani (Lucen.) Clerici
+#r c. 9, C. I, q. 3
+#pl Venantius
+#pl Lunen. Episcopus
+#r c. 10, D. L
+#pl Mediolanen. Archiepiscopus
+#r c. 17, 32, X (I, 3)
+#r c. 1, X (II, 17)
+#r c. 6, X (II, 22)
+#r c. 56, X (II, 28)
+#r c. un., X (III, 12)
+#r c. 14, X (V, 7)
+#r c. 3, X (V, 38)
+#n 604
+#pl Thado
+#pl Mediolanen. Archiepiscopus
+#r c. 23, C. XVII, q. 4
+#pl Constantinus
+#pl Mediolanen. Episcopus
+#r c. 1, D. L
+#r c. 74, C. XI, q. 3
+#pl Mediolanen. Archidiaconus
+#r c. 9, X (II, 21)
+#pl Mediolanen. Clerici
+#r c. 17, D. LXXXI
+#pl Mediolanen. Archiepiscopi
+#pl Suffraganei
+#r c. 3, X (V, 38)
+#col 514
+#pl Messanen. Archiepiscopus
+#r c. 37, X (I, 29)
+#n 378
+#pl Messanen. Episcopus
+#r c. 14, C. XII, q. 2
+#pl Messanen. Capitulum
+#r c. 56, X (I, 6)
+#r c. 7, X (IV, 7)
+#pl Mileten. Episcopus
+#r c. 6, X (I, 20)
+#pl Minerbien. Episcopus
+#n 5219
+#pl Montis Regalis Archiepiscopus
+#r c. 10, X (III, 13)
+#pl Muranus Episcopus
+#r c. 3, X (III, 27) (?)
+#pl Mutinen. Episcopus
+#r c. 12, X (I, 11)
+#r c. 5, X (IV, 4)
+#r c. 13, X (V, 19)
+#pl Mutinen. Canonici
+#r c. 9, X (I, 38)
+#pl Narnien. Episcopus
+#r c. 2, X (II, 10) (?)
+#pl Neapolitanus Archiepiscopus
+#r c. 21, X (II, 24)
+#r c. 1, X (III, 36)
+#pl Neapolitanus Episcopus
+#r c. 2, C. XXXV, q. 5
+#pl Paschasius
+#pl Neapolitanus Episcopus
+#r c. 3, D. XLV
+#pl Felix
+#pl Nucerinus Episcopus
+#r c. 6, D. LV
+#pl Ostien. Episcopus
+#r c. 2, X (I, 5)
+#col 515
+#pl Panormitanus Archiepiscopus
+#r c. 4, X (I, 6)
+#r c. 11, X (III, 4)
+#r c. 3, X (IV, 5)
+#pl Papien. Episcopus
+#r c. 10, X (III, 8)
+#r c. 14, X (IV, 1)
+#pl Papien. Episcopus electus
+#r c. 1, X (II, 21)
+#pl Papien. Archipresbyter
+#r c. 10, X (III, 8)
+#pl Parmen. Episcopus
+#r c. 36, X (I, 6)
+#r c. 7, X (II, 26)
+#pl Patavinus (Paduanus) Episcopus
+#r c. 7, X (II, 1)
+#r c. 6, X (IV, 1)
+#r c. 16, X (V, 12)
+#r c. 1, X (V, 32)
+#pl Pennen. (Pinnen.) Episcopus
+#r c. 51, X (II, 20)
+#pl Pennen. (Pinnen.) Capitulum
+#r c. 17, X (I, 6)
+#pl Pisanus Archiepiscopus
+#r c. 9, X (I, 43)
+#r c. 12, X (II, 2)
+#r c. 12, X (II, 24)
+#r c. 17, X (II, 26)
+#r c. 16, X (III, 31)
+#r c. 3, 13, X (III, 32)
+#r c. 11, X (IV, 2)
+#pl Pisani Canonici
+#r c. 33, X (II, 20)
+#r c. 8, X (II, 21)
+#pl Pistorien. Episcopus
+#r c. 9, X (III, 2)
+#r c. 24, X (III, 30)
+#r c. 33, X (V, 39)
+#col 516
+#pl Placentinus Episcopus
+#r c. 21, X (I, 6)
+#r c. 6, X (II, 7)
+#r c. 17, 37, X (II, 20)
+#r c. 9, X (V, 19)
+#pl Radnaldus
+#pl Portuen. Episcopus
+#r c. 4, C. XXXI, q. 2
+#pl Praenestinus Episcopus
+#r c. 22, X (I, 6)
+#r c. 6, X (II, 14)
+#pl Rapollen. Episcopus
+#r c. 17, X (IV, 1)
+#pl Ravennaten. Archiepiscopus
+#r c. 5, X (I, 3)
+#r c. 8, X (I, 6)
+#r c. 4, X (I, 20)
+#r c. 8, X (III, 13)
+#pl Ioannes
+#pl Ravennaten. Archiepiscopus
+#r c. 7, D. LXXIV
+#pl Ravennaten. Archiepiscopus electus
+#r c. 11, X (I, 9)
+#pl Ioannes
+#pl Ravennaten. Episcopus
+#r c. 23, C. XXV, q. 2
+#r c. 1, 2, C. XXXIII, q. 1
+#pl Marinianus
+#pl Ravennaten. Episcopus
+#r c. 11, D. L
+#r c. 1, D. LVIII
+#r c. 3, C. XII, q. 5
+#pl Ravennaten. Canonici
+#r c. 6, X (III, 28)
+#pl Ravennaten. Clerici
+#r c. 3, X (I, 5)
+#pl Rheginen. Archiepiscopus
+#r c. 22, 37, X (I, 29)
+#col 517
+#pl Rheginen. Episcopus
+#r c. 4, X (I, 22)
+#pl Romana
+#pl Sacra Congregatio de Propaganda Fide
+#n 6033
+#pl Cardinalis S. Praxedis
+#n 1319, 1378
+#n 5830
+#pl Archipresbyter
+#pl S. Mariae Maioris
+#r c. 13, X (I, 2)
+#pl Rossanen. Archiepiscopus
+#r c. 5, X (IV, 14)
+#pl Salernitanus Archiepiscopus
+#r c. 4, X (II, 1)
+#r c. 14, 15, X (II, 20)
+#r c. 4, X (II, 26)
+#r c. 3, X (III, 2)
+#r c. 13, X (III, 5)
+#r c. 2, X (III, 32)
+#r c. 3, X (IV, 4)
+#r c. 5, X (V, 19)
+#pl Salutiarum Episcopus
+#n 459
+#pl Scalae Episcopus
+#n 1552
+#pl Gallio
+#pl Senen. (Senarum) Archiepiscopus
+#r c. 12, 14, C. III, q. 9
+#pl Senen. (Senarum) Episcopus
+#r c. 53, X (V, 39)
+#pl Senogallien. Episcopus
+#r c. 3, X (II, 15)
+#pl Soanen. Episcopus
+#r c. 19, X (I, 31)
+#pl Sorani Canonici
+#r c. 13, X (IV, 1)
+#col 518
+#pl Spoletanus Episcopus
+#r c. 20, X (III, 39)
+#r c. 6, X (IV, 7)
+#pl Squillacen. Episcopus
+#r c. 10, D. XXXIV
+#pl Iacobus
+#pl Squillacen. Episcopus
+#r c. 42, C. VII, q. 1
+#pl Suessani Canonici
+#r c. 2, X (III, 9)
+#pl Sutrinus Episcopus
+#r c. 3, X (II, 12)
+#pl Sutrini Canonici
+#r c. 3, X (II, 12)
+#pl Sypontinus Episcopus
+#r c. 2, X (V, 16)
+#pl Vitalinus
+#pl Sypontinus Episcopus
+#r c. 18, C. XXVII, q. 1
+#pl Syracusanus Episcopus
+#r c. 6, X (II, 23)
+#pl Andreas
+#pl Tarentinus Episcopus
+#r c. 7, D. XXXIII
+#pl Tarentini Clerici
+#r c. 17, D. IV, <i>de cons.</i>
+#pl Tarvisinus Canonicus
+#r c. 29, X (I, 29)
+#pl Taurinen. Archiepiscopus
+#n 312
+#pl Taurinen. Episcopus
+#n 577
+#pl Leo
+#pl Theanen. Episcopus
+#r c. 17, C. II, q. 1
+#r c. 1, C. XV, q. 5
+#col 519
+#pl Ticinen. S. Vincentii Praepositus
+#r c. 8, C. I, q. 3
+#pl Tusculanus Episcopus
+#n 34
+#pl Urbinaten. Episcopus
+#r c. 3, X (II, 15)
+#pl Ioannes
+#pl Veliternus Episcopus
+#r c. 44, C. VII, q. 1
+#r c. 49, C. XVI, q. 1
+#pl Cenomanticus
+#pl Venetiarum Episcopus
+#r c. 4, D. L
+#pl Venetiarum Inquisitores
+#n 77
+#pl Vercellen. Episcopus
+#r c. 17, X (II, 1)
+#r c. 25, 26, X (III, 30)
+#r c. 24, X (IV, 1)
+#n 577
+#pl Veronen. Episcopus
+#r c. 7, X (II, 12)
+#pl Verulanus Episcopus
+#r c. 3, X (I, 9)
+#r c. 3, X (III, 3)
+#pl Vicentinus Episcopus
+#r c. 10, X (V, 37)
+#pl Clementius
+#pl Vicentinus Episcopus Primas
+#r c. 3, C. VII, q. 1
+#pl Vigilien. Episcopus
+#r c. 3, X (IV, 21)
+#r c. 10, X (V, 3)
+#pl Volaterranus Episcopus
+#r c. 1, X (II, 4)
+#r c. 14, X (II, 13)
+#col 520
+#h5 γ – PENINSULA HISPANICA CUM INSULIS ADIACENTIBUS
+#st 11 – Hispania
+#pl Hispaniae Episcopi
+#r c. 2, 3, D. LXI
+#r c. 1, C. I, q. 3
+#r c. 13, C. II, q. 1.
+#r c. 19, C. IX, q. 3
+#r c. 14, C. XI, q. 3
+#r c. 14, D. III, <i>de cons.</i>
+#r c. 2, 3, D. V, <i>de cons.</i>
+#n 24
+#pl Hispaniae Inquisitor
+#n 102
+#sb Baetica Provincia
+#pl Baeticae Provinciae Episcopi
+#r c. 15, C. IX, q. 3
+#sb Navarien. Provincia
+#pl Navarien. Provinciae Episcopi
+#n 161
+#sb Toletana Provincia
+#pl Toletanae Provinciae Episcopi
+#r c. 15, C. IX, q. 3
+#pl Abulen. Episcopus
+#r c. 34, X (II, 28)
+#r c. 2, X (V, 2)
+#pl Asturicen. Episcopus
+#r c. 9, 10, X (III, 40)
+#pl Aurien. Episcopus
+#r c. 30, X (III, 38)
+#pl Bracharen. Archiepiscopus
+#r c. 7, X (I, 41)
+#r c. 2, X (III, 46)
+#r c. 18, X (V, 31)
+#r c. 36, X (V, 39)
+#pl Bracharen. Capitulum
+#r c. 7, X (I, 41)
+#col 521
+#pl Burgen. Episcopus
+#r c. 3, X (III, 9)
+#r c. 16, X (V, 17) (?)
+#pl Caesaraugustanus Episcopus
+#r c. 19, X (IV, 1)
+#pl Compostellanus Archiepiscopus
+#r c. 5, X (I, 8)
+#r c. 2, X (I, 37)
+#r c. 4, X (III, 40)
+#r c. 10, X (III, 49)
+#n 342
+#pl Luitfredus
+#pl Corduben. Episcopus
+#r c. 1, D. XXV
+#pl Hispalen. Archiepiscopus
+#n 102
+#pl Gordianus
+#pl Hispalen. Episcopus
+#r c. 1, C. XXX, q. 1
+#pl Legionen. Episcopus
+#r c. 30, X (I, 3)
+#r c. 14, X (I, 11)
+#pl Patronus
+#pl Legionen. Episcopus
+#r c. 14, D. LVI
+#pl Legionen. Archidiaconus
+#r c. 30, X (I, 3)
+#r c. 14, X (I, 11)
+#pl Oscen. Episcopus
+#r c. 1, X (I, 40)
+#r c. 5, X (I, 41)
+#n 365
+#pl Oscen. Capitulum
+#r c. 5, X (I, 41)
+#pl Salamantinus Episcopus
+#r c. 18, X (III, 30)
+#pl Segovien. Episcopus
+#r c. 5, X (II, 21)
+#r c. 2, X (V, 2)
+#col 522
+#pl Tarraconen. Archiepiscopus
+#r c. 35, X (II, 28)
+#r c. 10, X (III, 30)
+#r c. 2 (V, 9) in Extravag. com.
+#pl Himerius
+#pl Tarraconen. Episcopus
+#r c. 56, D. L
+#r c. 31, D. LXXXI
+#r c. 4, D. LXXXII
+#r c. 11, D. IV, <i>de cons.</i>
+#pl Tarraconen. Archiepiscopi Suffraganei
+#r c. 2 (V, 9) in Extravag. com.
+#pl Toletanus Archiepiscopus
+#r c. 24, X (I, 29)
+#r c. 14, X (II, 28)
+#r c. 10, X (III, 49)
+#r c. 11, X (V, 3)
+#r c. 4, X (V, 27)
+#n 456
+#pl Exuperius
+#pl Toletanus Episcopus
+#r c. 2, D. LXXXII
+#pl Valentinus Archiepiscopus
+#n 327
+#pl Zamoren. Episcopus
+#r c. 5, X (I, 10)
+#r c. 19, X (II, 28)
+#r c. 16, 24, X (III, 5)
+#r c. 18, X (III, 39)
+#r c. 2, X (V, 2)
+#st 12 – Lusitania (Portugallia)
+#pl Lusitaniae (Portugalliae) Episcopi
+#n 360, 595
+#pl Colimbrien. Episcopus
+#r c. 7, X (IV, 6)
+#r c. 14, X (V, 33)
+#n 2616
+#pl Egitanien. Episcopus
+#r c. 8, X (I, 38)
+#col 523
+#pl Elboren. Episcopus
+#n 3230
+#pl Lisbonen. Episcopus
+#r c. 7, X (IV, 6)
+#h4 b – REGIONES OCCIDENTALES
+#st 13 – Gallia
+#pl Galliae Episcopi
+#r c. 4, D. XLV
+#r c. 14, D. L
+#r c. 2, C. I, q. 3
+#r c. 21, C. II, q. 1
+#r c. 4, 5, C. III, q. 4
+#r c. 12, C. III, q. 5.
+#r c. 2, 11, 15, C. III, q. 9
+#r c. 1, C. IX, q. 2
+#r c. 8, 22, C. XI, q. 1
+#r c. 2, C. XV, q. 6
+#r c. 6, C. XVII, q. 4
+#r c. 4, C. XX, q. 3
+#r c. 13, C. XXVI, q. 6
+#r c. 4, X (II, 23)
+#r c. 7, X (III, 31)
+#r c. 9, X (V, 39)
+#n 590, 642, 677
+#pl Galliae Praelati
+#r c. 13, X (II, 1)
+#r c. 11, X (V, 19)
+#r c. 9, X (V, 39)
+#sb Aquitania
+#pl Aquitaniae Episcopi
+#r c. 6, C. XVII, q. 4
+#sb Corsica
+#pl Sichibertus
+#pl Corsicae Episcopus
+#r c. 38, D. L
+#sb Vasconia
+#pl Vasconiae Episcopi
+#r c. 6, C. XVII, q. 4
+#col 524
+#pl Agathen. Episcopus
+#r c. 15, X (I, 9)
+#r c. 6, X (I, 40)
+#pl Altissiodoren. (Autissiodoren.) Episcopus
+#r c. 12, X (III, 4)
+#r c. 6, X (IV, 15)
+#r c. 15, X (V, 19)
+#pl Ambianen. Episcopus
+#r c. un., X (II, 29)
+#r c. 16, X (III, 1)
+#r c. 15, X (III, 30)
+#r c. 2, X (IV, 15)
+#r c. 3, X (IV, 19)
+#r c. 7, X (V, 16)
+#r c. 7, X (V, 33)
+#pl Andegaven. Decanus
+#r c. 2, X (I, 7)
+#pl Andegaven. Capitulum
+#r c. 2, X (I, 7)
+#pl Arelaten. Archiepiscopus
+#r c. 5, X (III, 6)
+#r c. 3, X (III, 42)
+#pl Arelaten. Episcopus
+#r c. 23, X (IV, 1)
+#pl Rostanus
+#pl Arelaten. Episcopus
+#r c. 47, C. XXVII, q. 2
+#pl Atrebaten. Episcopus
+#r c. 40, X (II, 20)
+#pl Siagrius
+#pl Augustodunen. Episcopus
+#r c. 7, D. XVII
+#r c. 2, 4, 13, C. I, q. 1
+#r c. 3, C. I, q. 6
+#pl Aurelianen. Episcopus
+#r c. 13, X (II, 19)
+#n 1064
+#col 525
+#pl Auxien. (Auxitanus) Archiepiscopus
+#r c. 7, X (I, 31)
+#pl Baiocen. Episcopus
+#r c. 33, X (I, 6)
+#r c. 31, X (I, 29)
+#pl Baionen. Episcopus
+#r c. 2, X (IV, 8)
+#pl Bellovacen. Episcopus
+#r c. 13, X (II, 2)
+#r c. 7, X (II, 7)
+#r c. 9, 44, X (II, 20)
+#r c. 27, X (IV, 1)
+#r c. 9, X (IV, 17)
+#pl Bisuntinus Archiepiscopus
+#r c. 39, X (II, 20)
+#r c. 23, X (III, 5)
+#r c. 14, X (V, 1)
+#r c. 2, X (V, 8)
+#r c. 15, X (V, 12)
+#r c. 6, X (V, 27)
+#pl Bisuntinus Decanus
+#r c. 52, X (I, 6)
+#pl Bisuntinum Capitulum
+#r c. 32, X (I, 6)
+#pl Biterren. Episcopus
+#r c. un. (III, 10) in VIº
+#r c. un. (III, 15) in VIº
+#pl Bituricen. Archiepiscopus
+#r c. 31, X (I, 3)
+#pl Rudolphus
+#pl Bituricen. Archiepiscopus
+#r c. 8, C. IX, q. 3
+#r c. 5, C. XXXIII, q. 2
+#pl Bituricen. Archidiaconus
+#r c. 13, X (II, 13)
+#pl Burdigalen. Archiepiscopus
+#r c. 10, X (II, 14)
+#r c. 14, X (III, 5)
+#col 526
+#pl Frontarius
+#pl Burdigalen. Archiepiscopus
+#r c. 17, C. XII, q. 2
+#pl Cabillonen. Episcopus
+#r c. 12, X (I, 2)
+#r c. 4, X (I, 38)
+#pl Cabillonen. Cantor
+#r c. 12, X (I, 2)
+#pl Cameracen. Episcopus
+#r c. 16, X (III, 8)
+#n 4085
+#pl Cameracen. Episcopus electus
+#r c. 18, X (I, 3)
+#pl Cameracen. Praepositus
+#r c. 4, X (III, 8)
+#pl Cameracen. Decanus
+#r c. 18, X (I, 3)
+#pl Cameracen. Capitulum
+#r c. 4, 16, X (III, 8)
+#pl Carnoten. Episcopus
+#r c. 11, X (I, 29)
+#r c. 5, X (I, 36)
+#r c. 9, X (III, 39)
+#pl Carnoten. Episcopus electus
+#r c. 4, X (I, 29)
+#pl Catalaunen. Episcopus
+#r c. 4, X (I, 38)
+#pl Catalaunen. Capitulum
+#r c. 57, X (I, 6)
+#pl Cavallicen. Episcopus
+#n 1672
+#pl Cenomanen. Episcopus
+#r c. 1, X (I, 22)
+#r c. 10, X (IV, 2)
+#r c. 2, X (IV, 6)
+#r c. 5, X (V, 18)
+#r c. 11, X (V, 39)
+#col 527
+#pl Cenomanen. Decanus
+#r c. 5, X (I, 4)
+#pl Cenomanen. Capitulum
+#r c. 5, X (I, 4)
+#pl Claramontanus Episcopus
+#r c. 2, X (III, 11)
+#r c. 10, X (III, 28)
+#r c. 5, X (V, 17)
+#pl Constantien. Episcopus
+#r c. 15, X (II, 27)
+#n 779
+#pl Genebaldus
+#pl Constantien. Episcopus
+#r c. 110, C. XI, q. 3
+#pl Grimaldus
+#pl Constantien. Episcopus
+#r c. 1, D. LII
+#pl Salomon
+#pl Constantien. Episcopus
+#r c. 2, C. XV, q. 5
+#pl Corisopiten. Episcopus
+#r c. 52, X (II, 20)
+#pl Engolismen. Episcopus
+#r c. 7, X (I, 20)
+#pl Theodorus
+#pl Foroiulien. Episcopus
+#r c. 49, D. I, <i>de poenit.</i>
+#pl Gebennen. Episcopus
+#r c. 21, X (V, 1)
+#pl Lameten. Episcopus
+#r c. 13, X (II, 19)
+#pl Anselmus
+#pl Lemovicen. Episcopus
+#r c. 7, C. XXX, q. 1 (?)
+#pl Lexovien. Episcopus
+#r c. 12, X (I, 38)
+#r c. 4, X (III, 48)
+#col 528
+#pl Lingonen. Episcopus
+#r c. 1, X (V, 30)
+#r c. 16, X (V, 33)
+#pl Lugdunen. Archiepiscopus
+#r c. 2, X (I, 4)
+#r c. 14, X (III, 32)
+#r c. 6, X (III, 41)
+#r c. 6, X (V, 9)
+#r c. 11, X (V, 33)
+#r c. 37, X (V, 39)
+#pl Hugo
+#pl Lugdunen. Archiepiscopus
+#r c. 10, C. IX, q. 2
+#pl Lugdunen. Episcopus electus
+#r c. 46, X (I, 6)
+#pl Lugdunen. Capitulum
+#r c. 2, X (I, 4)
+#pl Massilien. Episcopus
+#r c. 6, X (I, 40)
+#n 634
+#pl Melden. Episcopus
+#r c. 15, X (III, 4)
+#pl Morinen. Canonicus
+#r c. 32, X (I, 6)
+#pl Rusticus
+#pl Narbonen. Episcopus
+#r c. 10, D. XXXI
+#r c. 2, D. LXXXVI
+#pl Nemausen. Episcopus
+#r c. 5, X (II, 30) (?)
+#pl Noviomen. Episcopus
+#r c. 5, X (II, 12)
+#pl Parisien. Archiepiscopus
+#r c. 8, X (I, 4)
+#n 501, 645, 655, 679, 1063
+#pl Parisien. Episcopus
+#r c. 43, X (I, 3)
+#r c. 32, X (I, 20)
+#col 529
+#r c. 16, X (II, 26)
+#r c. 54, X (II, 28)
+#r c. 2, X (III, 24)
+#r c. 1, X (IV, 18)
+#r c. 27, X (V, 40)
+#pl Parisien. Archidiaconus
+#r c. 54, X (I, 6)
+#r c. 7, X (II, 19)
+#r c. 7, X (III, 7)
+#pl Parisien. Decanus
+#r c. 8, X (I, 4)
+#r c. 32, X (I, 6)
+#pl Parisien. Succentor
+#r c. 54, X (I, 6)
+#pl Parisien. Canonici
+#r c. 8, X (I, 4)
+#r c. 5, X (II, 16)
+#pl Parisien. Capitulum
+#r c. 9, X (I, 4)
+#r c. 4 (III, 14) in VIº
+#pl Pictavien. Episcopus
+#r c. 3, X (I, 4)
+#r c. 30, X (I, 29)
+#r c. 7, X (III, 3)
+#r c. 2, X (IV, 13)
+#pl Rhemen. Archiepiscopus
+#r c. 13, C. II, q. 6
+#r c. 2, 5, X (II, 28)
+#r c. 14, X (III, 30)
+#r c. 1, X (IV, 6)
+#r c. 1 (V, 2) in VIº
+#n 29
+#pl Hincmarus
+#pl Rhemen. Archiepiscopus
+#r c. 102, C. XI, q. 3
+#pl Rhemen. Archiepiscopi Suffraganei
+#r c. 1 (V, 2) in VIº
+#pl Rothomagen. Archiepiscopus
+#r c. 24, X (I, 3)
+#r c. 11, X (I, 14)
+#col 530
+#r c. 36, X (I, 29)
+#r c. 8, X (I, 31)
+#r c. 26, X (III, 38)
+#r c. 3, X (IV, 17)
+#pl Rothomagen. Episcopus
+#r c. 2, C. I, q. 3
+#pl Victricius
+#pl Rothomagen. Episcopus
+#r c. 2, D. LXXI
+#r c. 14, C. III, q. 6
+#n 16
+#pl Rothomagen. Decanus
+#r c. 2, X (II, 4)
+#pl Rothomagen. Capitulum
+#r c. 48, X (I, 6)
+#pl Rothomagen. Archiepiscopi Suffraganei
+#r c. 8, X (I, 31)
+#pl Senonen. Archiepiscopus
+#r c. 1, 15, 19, X (I, 3)
+#r c. 5, X (I, 29)
+#r c. 12, X (I, 31)
+#r c. 3, X (II, 24)
+#r c. 10, X (III, 10)
+#r c. 7, X (III, 19)
+#r c. 10, X (V, 34)
+#r c. 1-3, 40, X (V, 39)
+#n 29
+#pl Senonen. Episcopus
+#r c. 14, X (II, 19)
+#r c. 7, X (III, 40)
+#pl Senonen. Archidiaconus
+#r c. 14, X (II, 19)
+#pl Senonen Decanus
+#r c. 1, X (I, 5)
+#pl Senonen. Capitulum
+#r c. 1, X (I, 5)
+#pl Senonen. Archiepiscopi Suffraganei
+#r c. 10, X (III, 10)
+#col 531
+#pl Silvanecten. Episcopus
+#r c. 33, X (I, 3)
+#r c. 53, 54, X (I, 6)
+#pl Exuperius
+#pl Tolosanus Episcopus
+#r c. 2, D. LXXXII
+#n 17
+#pl Trecen. Episcopus
+#r c. 32, X (I, 20)
+#r c. 19, X (II, 2)
+#r c. 25, X (III, 5)
+#r c. 7, X (III, 7)
+#r c. 7, X (III, 34)
+#pl Trecoren. Episcopus
+#r c. 52, X (II, 20)
+#pl Tullen. Canonici
+#r c. 32, X (II, 24)
+#r c. 3, X (III, 23)
+#pl Turonen. Archiepiscopus
+#r c. 5, X (I, 11)
+#r c. 18, X (I, 17)
+#r c. 5, X (I, 18)
+#r c. 9, X (I, 31)
+#r c. 11, X (III, 28)
+#n 9
+#r c. 6, X (V, 16)
+#r c. 11, X (V, 31)
+#n 601
+#pl Airardus
+#pl Turonen. Archiepiscopus
+#r c. 10, C. II, q. 1
+#pl Turonen. Episcopus
+#r c. 29, X (II, 20) (?)
+#pl Turonen. Archidiaconus
+#r c. 10, X (II, 13)
+#pl Turonen. Archipresbyter
+#r c. 10, X (II, 13)
+#pl Valentinen. Episcopus
+#r c. 21, X (V, 1)
+#col 532
+#pl Ado
+#pl Viennen. Archiepiscopus
+#r c. 4, D. XXXII
+#r c. 22, C. XII, q. 2
+#pl Viennen. Episcopi
+#r c. 7, D. XIX
+#pl Warmien. Episcopus
+#n 368
+#st 14 – Belgium
+#pl Gandaven. Episcopus
+#n 570
+#pl Leodien. Decanus
+#r c. 34, X (I, 3)
+#pl Leodien. Magister
+#r c. 34, X (I, 3)
+#pl Leodien. Canonici
+#r c. 13, X (I, 9)
+#pl Mechlinien. Archiepiscopus
+#n 471, 488
+#n 488
+#pl Namurcen. Episcopus
+#n 4766
+#pl Tornacen. Episcopus
+#r c. 7, X (I, 3)
+#r c. 4, X (I, 9)
+#r c. 18, X (III, 5)
+#r c. 2, X (III, 40)
+#st 15 – Hollandia
+#pl Harlemen. Episcopus
+#n 950
+#pl Ruremunden. Episcopus
+#n 4925
+#pl Amandus
+#pl Ultraiecten. Episcopus
+#r c. 2, 12, D. L
+#pl Ultraiecten. Canonici
+#r c. 20, X (III, 31)
+#col 533
+#h4 c – REGIONES SEPTENTRIONALES
+#st 16 – Britannia Maior
+#pl Britanniae Maioris Episcopi
+#r c. 5, C. I, q. 7
+#r c. 4, C. X, q. 1
+#r c. 7, C. XXVI, q. 5
+#r c. 21, X (III, 38)
+#r c. 11, X (IV, 1)
+#n 979, 1001, 4868
+#pl Augustinus
+#pl Anglorum Episcopus
+#r c. 1, D. VI
+#r c. 1, X (I, 33)
+#pl Cantuarien. Archiepiscopus
+#r c. 2, 29, X (I, 3)
+#r c. 20, X (I, 6)
+#r c. 3, X (I, 14)
+#r c. 19, 27, X (I, 29)
+#r c. 4, 5, X (I, 31)
+#r c. 6, X (I, 35)
+#r c. 11, X (I, 38)
+#r c. 1, X (II, 8)
+#r c. 7, X (II, 13)
+#r c. 7, X (II, 22)
+#r c. 17, 25, X (II, 28)
+#r c. 7, X (III, 1)
+#r c. 4, X (III, 2)
+#r c. 4, X (III, 4)
+#r c. 3, X (III, 7)
+#r c. 3, X (III, 22)
+#r c. 8, 9, X (III, 34)
+#r c. 5, X (III, 50)
+#r c. 1, X (IV, 8)
+#r c. 30, 36, X (V, 3)
+#r c. 2, X (V, 19)
+#r c. 2, X (V, 32)
+#r c. 5, X (V, 33)
+#r c. 3, X (V, 37)
+#n 50
+#r c. 3, X (I, 14)
+#r c. 19, X (I, 29)
+#col 534
+#r c. 1, X (I, 30)
+#r c. 4, X (I, 31)
+#r c. 6, X (I, 35)
+#r c. 4, X (III, 2)
+#r c. 3, X (III, 7)
+#r c. 2, X (V, 19)
+#pl Conventren. Episcopus
+#r c. 12, X (I, 29)
+#pl Dulmen. Episcopus
+#r c. 17, X (II, 2)
+#r c. 34, X (II, 20)
+#pl Eboracen. Archiepiscopus
+#r c. 4, X (I, 3)
+#r c. 9, X (I, 9)
+#r c. 3, X (I, 10)
+#r c. 9, X (I, 17)
+#r c. 12, 13, X (I, 29)
+#r c. 5, X (I, 35)
+#r c. 6, X (I, 36)
+#r c. 2, X (I, 43)
+#r c. 1, X (II, 16)
+#r c. 4, X (II, 22)
+#r c. 5, 9, X (II, 27)
+#r c. 16, 24, X (II, 28)
+#r c. 5, X (III, 2)
+#r c. 4, 5, X (III, 4)
+#r c. 3, X (III, 8)
+#r c. 5, 10, 20, 31, X (III, 38)
+#r c. 3, X (III, 48)
+#r c. 5, X (IV, 2)
+#r c. 10, X (IV, 17)
+#r c. 12, X (V, 3)
+#pl Eboracen. Episcopus
+#r c. 34, X (II, 20)
+#r c. 22, X (V, 12)
+#pl Elien.
+Vide: <i>Helien.</i>
+#pl Exonien. Episcopus
+#r c. 6, X (I, 17)
+#r c. 17, X (I, 29)
+#r c. 4, X (I, 35)
+#col 535
+#r c. 6, X (II, 1)
+#r c. 6, X (II, 13)
+#r c. 3, X (II, 14)
+#r c. 8, 18, X (II, 20)
+#r c. 8, X (III, 2)
+#r c. 3, X (III, 21)
+#r c. 7, X (III, 30)
+#r c. 4, X (III, 32)
+#r c. 1, X (III, 34)
+#r c. 6, X (III, 38)
+#r c. 2, 16, X (IV, 1)
+#r c. 4, 6, X (IV, 17)
+#r c. 4, X (IV, 21)
+#r c. 6, 9, X (V, 12)
+#r c. 3, X (V, 31)
+#pl Helien. Episcopus
+#r c. 14, X (I, 3)
+#r c. 2, X (I, 28)
+#r c. 28, X (I, 29)
+#r c. 11, X (I, 31)
+#r c. 3, X (I, 41)
+#r c. 14, X (II, 1)
+#r c. 32, X (II, 20)
+#r c. 8, X (II, 22)
+#r c. 4, X (II, 25)
+#r c. 53, X (II, 28)
+#r c. 6, X (III, 7)
+#r c. 9, X (III, 10)
+#r c. 2, X (III, 22)
+#r c. 7, X (III, 24)
+#r c. 9, X (III, 31)
+#r c. 29, X (III, 38) (?)
+#r c. 19, X (V, 33)
+#pl Helien. Archidiaconus
+#r c. 4, X (II, 13)
+#r c. 2, X (II, 14)
+#pl Herforden. Episcopus
+#r c. 2, 3, X (I, 11)
+#r c. 7, X (II, 20)
+#r c. 2, X (III, 3)
+#r c. 4, X (IV, 2)
+#r c. 4, X (IV, 17)
+#col 536
+#pl Lincolnen. Episcopus
+#r c. 8, X (I, 3)
+#r c. 36, X (II, 28)
+#r c. 13, X (V, 12)
+#pl Lincolnen. Episcopus electus
+#r c. 2, X (I, 17)
+#pl Lincolnen. Decanus
+#r c. 4, X (I, 40)
+#pl Londonen. Archiepiscopus
+#r c. 22, X (V, 33)
+#pl Londonen. Episcopus
+#r c. 1, X (I, 9)
+#r c. 1, 3, X (I, 29)
+#r c. 6, X (II, 1)
+#r c. 32, X (II, 20)
+#r c. 10, X (II, 24)
+#r c. 51, X (II, 28)
+#r c. 6, X (III, 2)
+#r c. 1, X (III, 16)
+#r c. 12, X (III, 38) (?)
+#r c. 6, 7, X (III, 50)
+#r c. 3, X (V, 27)
+#r c. 6, X (V, 37)
+#r c. 35, X (V, 39)
+#pl Norvicen. Episcopus
+#r c. 9, X (I, 3)
+#r c. 1, X (I, 28) (?)
+#r c. 7, X (I, 29)
+#r c. 9, X (I, 36) (?)
+#r c. 11, X (II, 24)
+#r c. 6, 7, X (II, 27)
+#r c. 4, 37, X (II, 28)
+#r c. 5, X (III, 3)
+#r c. 2, X (III, 34)
+#r c. 24, X (III, 38)
+#r c. 6, X (IV, 2)
+#pl Norvicen. Archidiaconus
+#r c. 6, X (III, 7)
+#r c. 2, X (III, 22)
+#col 537
+#pl Richemundiae Archidiaconus
+#r c. 2, X (II, 25)
+#r c. 7, X (III, 8)
+#pl Rofen. Episcopus
+#r c. 51, X (II, 28)
+#pl Vigorien. Archiepiscopus
+#r c. 12, X (III, 5)
+#pl Vigorien. Episcopus
+#r c. 9, X (I, 6)
+#r c. 6, X (I, 28)
+#r c. 4, X (I, 35)
+#r c. 6, X (I, 36)
+#r c. 2, X (I, 40)
+#r c. 1, X (II, 8)
+#r c. 2, 4, X (II, 13)
+#r c. 8, X (II, 20)
+#r c. 10, X (II, 24)
+#r c. 9, 47, X (II, 28)
+#r c. 2, X (II, 30)
+#r c. 3, X (III, 10)
+#r c. 3, X (III, 24)
+#r c. 6, X (III, 30) (?)
+#r c. 3, X (III, 41)
+#pl IV, 6)
+#r c. 11, X (V, 1)
+#pl Vintonien. Episcopus
+#r c. 3, X (I, 3)
+#r c. 3, X (I, 28)
+#r c. 6, 17, X (I, 29)
+#r c. 3, X (II, 14)
+#r c. 6, X (III, 30)
+#r c. 8, 9, X (III, 38)
+#r c. 4, X (IV, 17)
+#pl Westmonasterien. Archiepiscopus
+#n 4861
+#pl Scotia
+#pl Scotiae Episcopi
+#n 637
+#pl S. Andreae Episcopus
+#r c. 6, X (II, 12)
+#col 538
+#r c. 9, X (II, 22)
+#r c. 9, X (III, 24)
+#sb Hibernia
+#pl Hiberniae Archiepiscopi
+#n 4631, 4787, 4849
+#pl Hiberniae Episcopi
+#r c. 44, D. IV, <i>de cons.</i>
+#n 313, 513, 517, 4714
+#pl Quirinus
+#pl Hiberniae Episcopus
+#r c. 44, 84, D. IV, <i>de cons.</i>
+#pl Armacanus Archiepiscopus
+#r c. 7, X (II, 14)
+#pl Caselen. Archiepiscopus
+#r c. 12, X (I, 17)
+#r c. 7, X (II, 14)
+#pl Limericen. Episcopus
+#n 4610
+#pl Miden. Episcopus
+#n 4628
+#st 17 – Norvegia
+#pl Norvegiae Praefectus Ap.
+#n 4895
+#pl Nidrosien. Archiepiscopus
+#r c. 8, X (I, 9)
+#r c. 5, X (I, 40)
+#r c. 12, X (III, 28)
+#r c. 5, X (III, 42)
+#r c. 5, X (V, 37)
+#n 33
+#pl Nidrosien. Episcopus
+#r c. 3, X (III, 40)
+#st 18 – Suecia
+#pl Sueciae Vicarius Ap.
+#n 4606
+#pl Upsalen. Archiepiscopus
+#r c. 13, X (III, 41) (?)
+#col 539
+#h4 d – REGIONES CENTRALES
+#st 19 – Austria
+#pl Austriae Episcopi
+#n 521, 567
+#pl Bohemia
+#pl Pragen. Archiepiscopus
+#r c. 15, X (V, 1)
+#pl Pragen. Episcopus
+#r c. 3, X (III, 46)
+#pl Pragen. Canonici
+#r c. 9, X (V, 27)
+#sb Istria
+#pl Istriae Episcopi
+#n 23
+#pl Iustinopolitanus Episcopus
+#n 442
+#pl Tergestinus Episcopus
+#n 1239
+#pl Salisburgensis Provincia
+#pl Salisburgen. Praepositus
+#r c. 46, X (II, 20)
+#sb Tirolensis Provincia
+#pl Tridentinus Episcopus
+#r c. 7, X (I, 2)
+#st 20 – Germania
+#r c. 4, D. XLV
+#r c. 21, C. II, q. 1
+#n 558
+#sb Bavaria
+#pl Bavariae Episcopi
+#n 484, 596
+#sb Borussia (Prussia)
+#pl Borussiae (Prussiae) Episcopi
+#n 568, 593
+#r c. 35, X (III, 5)
+#col 540
+#r c. 2, X (III, 33)
+#n 460
+#pl Rudolphus
+#pl Argentinen. (Argentoraten.) Episcopus
+#r c. 15, C. XXXIII, q. 2
+#pl Augustanus Episcopus
+#n 362, 398, 499
+#pl Bambergen. Episcopus
+#r c. 4, X (I, 7)
+#pl Bremen. Capitulum
+#r c. 15, X (I, 14)
+#pl Colonien. Archiepiscopus
+#r c. 8, X (III, 19)
+#n 482
+#pl Colonien. Praepositus
+#r c. 8, X (III, 19)
+#pl Colonien. Canonici
+#r c. 19, X (III, 31)
+#pl Friburgen. Archiepiscopus
+#n 493, 539
+#pl Friburgen. Episcopus
+#n 503
+#pl Frisingen.
+Vide: <i>Monacen.</i>
+#pl Herbipolen. Capitulum
+#r c. 5, X (V, 27)
+#pl Hildesien. Episcopus
+#r c. 9, X (III, 8)
+#pl Hildesien. Canonici
+#r c. 9, X (III, 8)
+#pl Magdeburgen. Archiepiscopus
+#r c. 22, X (I, 3)
+#r c. 46, X (II, 20)
+#pl Magdeburgen. Magister
+#r c. 22, X (I, 3)
+#col 541
+#pl Guarnerius
+#pl Merseburgen. Episcopus
+#r c. 37, D. L
+#pl Meten. Episcopus
+#r c. 14, X (V, 12)
+#pl Meten. Archidiaconus
+#r c. 8, X (III, 10)
+#pl Meten. Capitulum
+#r c. 14, X (III, 4)
+#pl Moguntinus Archiepiscopus
+#n 477
+#pl Bonifatius
+#pl Moguntinus Archiepiscopus
+#r c. 17, C. VII, q. 1
+#pl Moguntinus Episcopus
+#r c. 3, X (I, 7)
+#pl Carolus
+#pl Moguntinus Episcopus
+#r c. 25, C. XXXII, q. 7
+#pl Luibertus
+#pl Moguntinus Episcopus
+#r c. 20, C. II, q. 5
+#pl Moguntinus Scholasticus
+#r c. 4, X (I, 7)
+#pl Moguntini Canonici
+#r c. 23, X (I, 6)
+#pl Monacen.-Friburgen. Archiepiscopus
+#n 538, 603
+#pl Monasterien. Episcopus
+#n 482
+#pl Paderbornen. Archiepiscopus
+#n 482
+#pl Spiren. Episcopus
+#n 458
+#pl Treviren. Episcopus
+#n 482
+#col 542
+#pl Triburien. Archiepiscopus
+#r c. 3, X (II, 9)
+#r c. 6, X (V, 38)
+#pl Vratislavien. Episcopus
+#r c. 27, X (I, 3) (?)
+#r c. 29, X (V, 39)
+#st 21 – Helvetia
+#pl Helvetiae Episcopi
+#n 486
+#pl Helvetiae Clerici
+#n 490
+#pl Basileen. Episcopus
+#r c. 6, X (III, 8)
+#n 491
+#pl Curien. Episcopus
+#n 486
+#pl Geneven. Episcopus
+#n 831
+#pl Sangallien. Episcopus
+#n 486
+#st 22 – Hungaria
+#pl Hungariae Episcopi
+#n 497, 594, 620, 2030, 6454
+#pl Alba-Iulien. Episcopus
+#n 526, 4844
+#pl Colocen. Archiepiscopus
+#r c. 16, ‡(I, 33)
+#r c. 33, X (II, 24)
+#r c. 5, X (III, 32)
+#pl Fogarasien. Archiepiscopus
+#n 526, 4844
+#pl Scepusien. Episcopus
+#n 843, 844
+#pl Strigonien. Archiepiscopus
+#r c. 8, X (II, 1)
+#r c. 20, X (III, 30)
+#r c. 5, X (III, 32)
+#r c. 30, 38, X (V, 30)
+#col 543
+#pl Strigonien. Praepositus
+#r c. 4, X (I, 5)
+#pl Strigonien. Capitulum
+#r c. 4, 5, X (I, 5)
+#pl Vacien. Episcopus
+#r c. 3, X (I, 20) (?)
+#pl Veszprimien. Episcopus
+#r c. 33, X (III, 5)
+#h4 e – REGIONES ORIENTALES
+#st 23 – Polonia
+#pl Poloniae Episcopi
+#n 307, 337, 387, 389, 413, 414, 623
+#pl Culmen. Archipresbyter
+#r c. 3, X (II, 3)
+#st 24 – Russia
+#pl Chiovien. Archiepiscopus
+#n 2497, 2500
+#h3 8 – IN ASIA
+#h4 a – ASIA MINOR
+#st 25 – Babylonia
+#pl Babylonen. Episcopus Latinus
+#n 4597
+#st 26 – Cilicia
+#pl Cestren. Episcopus
+#r c. 3, X (II, 19)
+#r c. 13, X (V, 3)
+#st 27 – Lydia
+#pl Smyrnen. Archiepiscopus
+#n 4858
+#pl Smyrnen. Vicarius Ap.
+#n 4682
+#st 28 – Palaestina
+#pl Bethlehemitani Canonici
+#r c. 4, X (II, 12)
+#r c. 2, X (II, 18)
+#col 544
+#pl Hierosolymitanus Patriarcha
+#r c. 3, X (I, 22)
+#r c. 2, X (II, 6)
+#r c. 5, X (III, 10)
+#pl Iacobus
+#pl Hierosolymitanus Episcopus
+#r c. 5, C. VI, q. 1
+#pl Tiberiaden. (Tiberien.) Episcopus
+#r c. 8, X (IV, 19)
+#st 29 – Syria
+#pl Syriae Delegatus Ap.
+#n 4918
+#pl Aleppen. Archiepiscopus
+#n 4757
+#pl Aleppen. Vicarius Ap.
+#n 4544
+#pl Antiochenus Patriarcha
+#r c. 1, X (I, 7)
+#r c. 16, X (III, 4)
+#pl Antiocheni Canonici
+#r c. 31, X (II, 24)
+#pl Antiochenae Provinciae Episcopi
+#r c. 6, C. II, q. 6
+#r c. 15, C. XXIV, q. 1
+#pl Beyrouthen.
+Vide: <i>Aleppen.</i>
+#pl Tyren. Archiepiscopus
+#r c. 4, X (IV, 14)
+#pl Tyren. Capitulum
+#r c. 4, X (IV, 14)
+#h4 b – ASIA MERIDIONALIS
+#st 30 – Indiae Orientales
+#pl Indiarum Orientalium Episcopi
+#n 4924, 4928, 4939
+#pl Indiarum Orientalium Vicarii Ap.
+#n 4876
+#col 545
+#pl Bengaliae Vicarius Ap.
+#n 4814
+#pl Coromandel.
+#pl Coadiutor Superioris Missionum
+#n 4622, 4623
+#pl Goanus Archiepiscopus
+#n 447
+#pl Mysurien. Vicarius Ap.
+#n 971, 1014, 1015, 4838
+#pl Peguanus Missionum Superior
+#n 811
+#pl Pondicheryen. Vicarius Ap.
+#n 4633, 4669, 4815, 4839, 4845
+#pl Thibet. Praefectus Missionum
+#n 4579
+#pl Vizagapatamen. Vicarius Ap.
+#n 4905
+#st 31 – Indochina
+#pl Cochinchinae Vicarius Ap.
+#n 4568, 4740, 4741, 4750, 4763, 4807
+#n 4825
+#st 32 – Siam
+#pl Siamen. Vicarius Ap.
+#n 4577, 4585, 4692, 4748, 4762
+#pl Malacen. Vicarius Ap.
+#n 1119, 4826
+#st 33 – Tunkin
+#pl Tunkini Vicarius Ap.
+#n 4503
+#n 4809, 4817, 4828, 4862
+#n 4632
+#n 4509
+#col 546
+#pl Tunkini Orientalis Vicarius Ap.
+#n 4516, 4743, 4744, 4896
+#h4 c – ASIA CENTRALIS
+#st 34 – Sinae (China)
+#pl Sinarum Vicarii Ap.
+#n 4749, 4903
+#pl Sinarum Missionarii
+#n 4644, 4707
+#pl Chan-si Vicarius Ap.
+#n 4689
+#pl Chen-si Vicarius Ap.
+#n 4689
+#pl Fokien. Vicarius Ap.
+#n 829, 4536, 4537
+#pl Hong-Kong Vicarius Ap.
+#n 1259
+#pl Hu-nan Vicarius Ap.
+#n 972
+#pl Hu-quang Missionarii
+#n 816
+#pl Kuytcheou Vicarius Ap.
+#n 4833, 4834
+#pl Kuytcheou Pro-Vicarius Ap.
+#n 4847
+#pl Nankin Vicarius Ap.
+#n 1145
+#pl Nankin. Vicarius Gen.
+#n 4761
+#pl Pekinen. Archiepiscopus
+#n 351
+#pl Sutchnen. Vicarius Ap.
+#n 823, 4561, 4598, 4649, 4654, 4690, 4710
+#pl Sutchnen. Oriental. Vicarius Ap.
+#n 1030
+#pl Tche-Kiang Vicarius Ap
+#n 963
+#pl Vunnan. Vicarius Ap.
+#n 903
+#col 547
+#h4 d – ASIA ORIENTALIS
+#st 35 – Corea
+#pl Coreae Vicarius Ap.
+#n 4775, 4794-4796
+#st 36 – Iaponia
+#pl Iaponiae Meridionalis Vicarius Ap.
+#n 1130
+#st 37 – Mandchuria
+#pl Leao-tong Vicarius Ap.
+#n 4808
+#h3 9 – IN AFRICA
+#h4 a – AFRICA SEPTENTRIONALIS
+#pl Africani Episcopi
+#r c. 5, 8, D. LXI
+#r c. 3, D. LXXVIII
+#r c. 24, C. XXV, q. 2
+#n 20
+#st 38 – Aegyptus
+#pl Aegypti Episcopi
+#r c. 6, C. II, q. 2
+#r c. 17, C. II, q. 7.
+#r c. 7, D. II, <i>de cons.</i>
+#pl Aegypti Delegatus Ap.
+#n 1008, 4857
+#pl Aegypti Vicarius Ap.
+#n 4888
+#pl Aegypti Missionarii
+#n 798
+#pl Dioscorus
+#pl Alexandriae Episcopus
+#r c. 4, D. LXXV
+#pl Theophilus
+#pl Alexandriae Episcopus
+#r c. 7, C. II, q. 6
+#pl Episcopi Alexandriae convenientes
+#r c. 16, C. II, q. 6
+#col 548
+#st 39 – Algeria (Numidia)
+#pl Algeriae Vicarius Ap.
+#n 803
+#pl Maduren. Vicarius Ap.
+#n 4837, 4855
+#st 40 – Tripolitania
+#pl Tripolitaniae Missionum Praefectus
+#n 812
+#st 41 – Tunisia (Byzachium)
+#pl Tunisiae Missionarii
+#n 721
+#pl Episcopi Byzachii convenientes
+#r c. 46, C. II, q. 7
+#pl Aurelius
+#pl Carthaginien. Episcopus
+#r c. 4, D. LXI
+#pl Cyprianus
+#pl Carthaginien. Episcopus
+#n 13
+#pl Episcopi Carthagini convenientes
+#n 21
+#pl Uticen. Episcopus
+#r c. 15, X (I, 9)
+#h4 b – AFRICA CENTRALIS
+#st 42 – Congo
+#pl Congi Missionarii
+#n 4506
+#pl Kaconghi Missionarii
+#n 827, 830
+#pl Loanghi Missionarii
+#n 827, 830, 4569
+#h4 c – AFRICA ORIENTALIS
+#st 43 – Aethiopia (Abissinia)
+#pl Abissiniae Missionarii
+#n 1146
+#col 549
+#pl Gallarum Vicarius Ap.
+#n 957, 994
+#h3 10 – IN AMERICA
+#h4 a – AMERICA SEPTENTRIONALIS
+#st 44 – Canadà
+#pl Canadae Episcopi
+#n 636, 4932
+#pl Ottawien. Episcopus
+#n 4894
+#pl Quebecen. Archiepiscopus
+#n 866
+#pl Quebecen. Episcopus
+#n 4639, 4640
+#pl S. Alberti Episcopus
+#n 1036
+#st 45 – Status Foederati Americae Septentrionalis
+#sb Septentrionalis
+#pl Statuum Foederatorum
+#pl Americae Septentrionalis Episcopi
+#n 628, 1001, 1046, 4875, 4933
+#pl Baltimoren. Archiepiscopus
+#n 640, 4904
+#n 1164
+#pl Milwaukien. Archiepiscopus
+#n 4922
+#pl Natcheten. Episcopus
+#n 4889
+#pl Nesqualien. Episcopus
+#n 1050
+#pl Philadelphien. Episcopus
+#n 953
+#pl Wayne-Castren. Episcopus
+#n 1114
+#h4 b – AMERICA CENTRALIS
+#st 46 – Haiti
+#pl Portus Principis Archiepiscopus
+#n 1053
+#col 550
+#st 47 – Jamaica
+#pl Iamaicae Vicarius Ap.
+#n 1069
+#st 48 – Mexico
+#pl Angelopolitanus Episcopus
+#n 232
+#pl Mexicanus Archiepiscopus
+#n 4385, 4709
+#pl Tlascalen.
+Vide: <i>Angelopolitana</i>
+#st 49 – Insula Dominica
+#pl Rosen. Episcopus
+#n 4856
+#st 50 – Respublica Sancti Dominici
+#pl Sancti Dominici Archiepiscopus
+#n 350
+#h4 c – AMERICA MERIDIONALIS
+#pl Americae Meridionalis Episcopi
+#n 639
+#st 51 – Aequator
+#pl Aequatoris Episcopi
+#n 668
+#st 52 – Bolivia
+#pl Pacen. Episcopus
+#n 465
+#st 53 – Brasilia
+#pl Brasiliae Episcopi
+#n 571, 598, 626, 643, 1056
+#st 54 – Cile
+#pl Sancti Iacobi de Cile Archiepiscopus
+#n 1269
+#st 55 – Guyana Galliae
+#pl Caiennae Missionarii
+#n 4580
+#st 56 – Paraguay
+#pl Paraguarien. Episcopus
+#n 236
+#col 551
+#pl Sanctissimae Assumptionis
+Vide: <i>Paraguarien.</i>
+#st 57 – Perù
+#pl Peruviani Episcopi
+#n 624, 638
+#h3 11 – IN OCEANIA
+#pl Oceaniae Vicarii Ap.
+#n 894
+#st 58 – Oceania Centralis
+#pl Oceaniae Centralis Vicarius Ap.
+#n 1024
+#col 552
+#st 59 – Oceania Occidentalis
+#pl Perthen. Administrator Ap.
+#n 1011
+#st 60 – Oceania Insularis
+#pl Insulae Sandwich Vicarius Ap.
+#n 913
+#h3 12 – CETERAE LEGES EX ARGUMENTO VEL EX CONTEXTU SPECIALES, QUAE AD CLERICOS REFERUNTUR ET IN TABELLA B REPERIUNTUR.
+#h2 III – RELIGIOSORUM PERSONAE PHYSICAE ET MORALES AD QUAS FONTES REFERUNTUR
+#h3 1 – OMNES RELIGIOSI
+#n 2017, 2029, 2346, 4381, 4418, 5337
+#h3 2 – ORDINES NON MENDICANTES
+#n 122
+#h3 3 – ORDINES MENDICANTES
+#n 121, 151, 5352
+#h3 4 – OMNES MONIALES
+#n 2039
+#h3 5 – MONIALES ORDINARIIS LOCORUM SUBIECTAE
+#n 4969
+#h3 6 – OMNES SORORES
+#n 2020
+#h3 7 – ITALIAE RELIGIOSI
+#n 2031
+#pl Calaritani coenobitae
+#r c. 2, C. I, q. 2
+#h3 8 – PARISIEN. RELIGIOSI
+#n 4420
+#h3 9 – IPREN. ORDINES NON MENDICANTES
+#n 2808
+#h3 10 – AMERICAE SEPTENTRIONALIS RELIGIOSI IN MISSIONIBUS
+#n 6060
+#h3 11 – ORDO CANONICORUM REGULARIUM S. AUGUSTINI CONGREGATIONIS SS. SALVATORIS LATERANENSIS
+#n 104, 137, 294, 2832
+#h3 12 – ORDO PRAEMONSTRATENSIS
+#r c. 21, X (I, 3)
+#n 3306, 6101
+#h3 13 – ORDO S. BENEDICTI
+#n 619, 652, 2022, 2048, 5142
+#col 553
+#sb Congregatio Cassinen.
+#n 104, 219, 247
+#pl Nullius Caven.
+#n 1221, 4305
+#pl Nullius Farfen.
+#n 2744, 3045, 3223, 3492, 3496, 3814, 5530
+#pl Farfen. Abbas.
+#r c. 7, X (III, 36)
+#pl Farfen. Conventus
+#r c. 5, 6, X (II, 25)
+#r c. 7, X (III, 36)
+#pl Nullius Montis Cassini
+#n 1330, 2195, 3309, 3355, 3360
+#pl Cassinen. Abbas
+#r c. 1, X (IV, 14)
+#pl Mutinen. Abbas
+#r c. 16, X (I, 6)
+#sb Congregatio Anglica
+#pl Eboracen. Prior.
+#r c. 47, X (I, 6)
+#pl Glastonen. Prior
+#r c. 1, X (III, 9)
+#pl Glastonen. Conventus
+#r c. 1, X (III, 9)
+#pl Herforden. Abbas
+#r c. 3, X (II, 14)
+#pl Scotia (S. Andreae Abbas)
+#r c. 6, X (II, 12)
+#sb Congregatio Hungarica
+#pl Boconen. Abbas
+#r c. 9, X (III, 19)
+#pl Nullius S. Martini de S. Monte Pannoniae
+#r c. 19, X (II, 26)
+#col 554
+#pl S. Martini de S. Monte Pannoniae Abbas
+#r c. 9, X (III, 19)
+#pl Simighien. Abbas
+#r c. 9, X (III, 19)
+#sb Congregatio Helvetica
+#pl Einsiedeln
+#n 5771
+#sb Congregatio Bavarica.
+#pl Schyren. Abbas
+#n 500
+#pl Campidonen. Abbas
+#n 393, 397
+#sb Congregatio Gallica
+#n 5068
+#pl Bellaeperticae Abbas
+#r c. 30, X (I, 6)
+#pl Cluniacen. Abbas
+#r c. 51, X (I, 6)
+#pl Grandissylvae Abbas
+#r c. 30, X (I, 6)
+#pl Maurien. Abbas
+#r c. 10, X (III, 28)
+#pl Trecen. Abbas
+#r c. 18, X (II, 2)
+#sb Congregatio Cassinen.|a primaeva observantia
+#n 2049
+#pl Afflighem. Abbas
+#r c. 20, X (III, 31)
+#pl Afflighem. Conventus
+#n 5125
+#pl Nullius Montis Virginis
+#n 1972, 2683, 2972, 2981, 3858
+#pl Nullius Sublacen.
+#n 548, 3520, 3556, 3816, 3819, 3822, 3824, 3952, 5791
+#col 555
+#pl Sublacen. Abbas
+#r c. 6, X (III, 35)
+#pl Sublacen. Conventus
+#r c. 6, X (III, 35)
+#sb Congregatio Vallisoletana
+#n 5817
+#pl Caesaraugustanus Prior
+#r c. 1, X (I, 40)
+#pl Dolen. Abbas
+#r c. 29, X (I, 6)
+#pl Sagonen. Abbas
+#r c. 29, X (I, 6)
+#h3 14 – CONGREGATIO MONACHORUM EREMITARUM CAMALDULENSIUM
+#n 1847
+#sb Congregatio Montis Coronae
+#n 5716
+#h3 15 – CONGREGATIO VALLIS UMBROSAE
+#pl Spogniae Abbas
+#r c. 1, X (II, 4)
+#h3 16 – CONGREGATIO SILVESTRINA
+#n 5220
+#pl Romanus Abbas
+#r c. 10, X (I, 2)
+#pl Romanus Conventus
+#r c. 10, X (I, 2)
+#h3 17 – CONGREGATIO MONTIS OLIVETI
+#n 1655, 1887, 1942, 3861
+#h3 18 – S. ORDO CISTERCIENSIS
+#r c. 6, X (I, 3)
+#r c. 26, X (I, 6)
+#r c. 1, X (I, 10)
+#r c. 2, X (I, 20)
+#r c. 12, X (III, 30)
+#col 556
+#r c. 6, X (V, 33)
+#r c. 10, X (V, 38)
+#n 1268, 1745, 1748, 6082
+#pl Casamarii Abbas
+#r c. 8, X (II, 19)
+#pl Casamarii Conventus
+#r c. 8, X (II, 19)
+#pl Claravallen. Abbas
+#n 29
+#pl Fontis Frigidi
+#r c. 26, X (I, 6)
+#pl Montis Soractis
+#n 1886
+#pl Trappen.
+#n 1982, 4382
+#h3 19 – ORDO CARTHUSIANORUM
+#r c. 20, X (V, 12)
+#n 115, 2452, 6003, 6074
+#h3 20 – EREMITAE B. PETRI DE PISIS
+#n 2853
+#h3 21 – ORDO S. BASILII MAGNI
+#n 3793, 5940
+#pl Nullius Cryptae Ferratae
+#n 379
+#h3 22 – ORDO PRAEDICATORUM
+#r c. 1 (III, 13) in VIº
+#r c. 2 (III, 14) in VIº
+#n 79, 712, 1253, 1394, 1421, 1996, 2867, 4091, 4383, 4387, 4460, 5121, 5127, 5411, 5938
+#h3 23 – ORDO FRATRUM MINORUM
+#r c. 1 (III, 13) in VIº
+#r c. 2 (III, 14) in VIº
+#n 53, 212, 247, 279, 688, 695, 1627, 1702, 1703, 1754, 1808, 1827, 1835, 1840, 1852, 1909, 1915, 2011, 2696, 3181, 4390, 4392, 4475, 4970, 5098, 5140, 5167, 5275, 5383, 5555, 5583, 5815, 6214, 6278, 6304, 6359
+#col 557
+#sb Provincia Dalmatica
+#n 1792
+#sb Italia
+#sb Provincia Apuliae
+#n 6346
+#pl Anconitana
+#n 1755
+#pl Brundusina
+#n 248
+#pl Conversana
+#n 5942
+#pl Narnien.
+#n 1765
+#pl Papien.
+#n 249
+#pl Romana
+#n 1999, 5814
+#sb Hispania
+#sb Provincia Baetica
+#n 1708
+#n 6331
+#sb Provincia Anglica
+#n 6333
+#sb Austria
+#sb Provincia S. Leopoldi
+#n 6345
+#sb Palaestina
+#pl Custos Terrae Sanctae
+#n 871
+#sb Aegyptus
+#n 793
+#h3 24 – ORDO FRATRUM MINORUM CONVENTUALIUM
+#n 218, 688, 1747, 1780, 1855, 4323
+#pl Nucerina
+#n 1648
+#col 558
+#pl Pisauren.
+#n 1988
+#h3 25 – ORDO FRATRUM MINORUM CAPUCCINORUM
+#n 688, 1634, 1779, 1790, 1813, 1851, 3094, 4431, 4467, 4475, 4966, 5120, 5139, 5712, 5942, 6000, 6192
+#pl Capuccini Missionarii
+#n 761
+#sb Bosnia-Herzegovina
+#pl Tribunen.
+#n 792
+#sb Italia
+#pl Neapolitana
+#n 1793
+#pl Sicilia
+#n 1793
+#sb Hispania
+#sb Provincia Baetica
+#n 455
+#sb Burgundia
+#n 4440
+#sb Hollandia
+#n 4450
+#sb Provincia Helvetica
+#n 5875
+#sb Mesopotamia
+#n 752
+#sb Thibet
+#n 4553
+#h3 26 – TERTIUS ORDO REGULARIS S. FRANCISCI
+#n 5063, 5088, 5119
+#h3 27 – ORDO RECOLLECTORUM SANCTI FRANCISCI
+#n 4970, 5098
+#h3 28 – ORDO FRATRUM EREMITARUM S. AUGUSTINI
+#n 212, 1786, 1848, 1873, 5211
+#col 559
+#sb Italia
+#pl Bononien.
+#n 1989
+#pl Piscien.
+#n 1992
+#sb Gallia
+#n 5406
+#sb Hibernia
+#n 889
+#h3 29 – ORDO FRATRUM CARMELITARUM
+#n 212, 301, 372, 1643, 1768, 1815, 1846, 1884, 2819, 2915
+#sb Hispania
+#n 1520
+#sb Gallia
+#n 4380
+#sb Persia
+#n 4462
+#h3 30 – ORDO FRATRUM CARMELITARUM DISCALCEATORUM
+#n 2046, 5066, 5957
+#sb Congregatio Italica
+#n 5633
+#sb Provincia Polonica
+#n 5793
+#h3 31 – ORDO SS. TRINITATIS REDEMPTIONIS CAPTIVORUM
+#n 1646
+#sb Congregatio Gallica
+#n 5630
+#h3 32 – ORDO B. M. V. DE MERCEDE REDEMPTIONIS CAPTIVORUM
+#n 1598, 1630
+#h3 33 – ORDO SERVORUM B. M. V.
+#n 187
+#col 560
+#sb Italia
+#pl Vicentina
+#n 4424
+#h3 34 – ORDO MINIMORUM
+#n 1677, 2579
+#h3 35 – ORDO CLERICORUM REGULARIUM (THEATINORUM)
+#n 1729, 1742
+#h3 36 – CONGREGATIO CLERICORUM REGULARIUM S. PAULI, BARNABITARUM
+#n 5959
+#h3 37 – SOCIETAS IESU
+#n 150, 153, 232, 1044, 4913, 5103, 5107, 6108
+#pl ASIA CENTRALIS
+#sb Sinarum
+#n 741
+#pl AFRICA CENTRALIS
+#pl Kwangen.
+#n 1220
+#h3 38 – ORDO CLERICORUM REGULARIUM A SOMASCHA
+#n 4379, 5917
+#sb Italia
+#pl Neapolitana
+#n 2337
+#h3 39 – ORDO HOSPITALARIUS SANCTI IOANNIS HIEROSOLYMITANUS
+#r c. 13, X (III, 38)
+#r c. 50, X (V, 39)
+#n 1997
+#sb Italia
+#pl Conversana
+#n 334
+#sb Hispania
+#r c. 3 (II, 14) in VIº
+#col 561
+#h3 40 – SANCTIMONIALES ORDINIS S. CLARAE
+#sb Hispania
+#pl Urgellen.
+#n 6157
+#h3 41 – MONIALES TERTII ORDINIS S. FRANCISCI
+#n 4967
+#h3 42 – MONIALES ORDINIS S. URSULAE
+#n 4411, 4427, 4976
+#h3 43 – CONGREGATIO ORATORII SANCTI PHILIPPI NERII
+#sb Perù
+#pl Limana
+#n 446, 1872
+#h3 44 – CONGREGATIO PRESBYTERORUM SAECULARIUM
+#n 1993
+#h3 45 – CONGREGATIO MISSIONIS (LAZARISTAE)
+#n 4414, 5886
+#sb Provincia Lituaniae
+#n 5711
+#h3 46 – SOCIETAS PARISIENSIS MISSIONUM AD EXTERAS GENTES
+#pl Superior Societatis
+#n 4781, 4831, 4882
+#pl Vicarii Ap. Societatis
+#n 4463
+#pl N. in Seminario Parisien.
+#n 4546
+#h3 47 – CONGREGATIO CLERICORUM SS. CRUCIS ET PASSIONIS D. N. I. C.
+#n 4289, 5149
+#col 562
+#h3 48 – CONGREGATIO SS. REDEMPTORIS
+#n 5109, 5114, 5138, 6079, 6282
+#sb Bavaria
+#pl Ratisbonen.
+#n 6354
+#h3 49 – CONGREGATIO SS. CORDIUM IESU ET MARIAE
+#n 1233
+#h3 50 – CONGREGATIO OBLATORUM B. M. V. IMMACULATAE
+#n 2045, 6089
+#h3 51 – CONGREGATIO OBLATORUM B. M. V.
+#n 5896
+#h3 52 – CONGREGATIO PRESBYTERORUM A PRETIOSISSIMO SANGUINE
+#n 5085
+#h3 53 – CONGREGATIO PRESBYTERORUM A SS. SACRAMENTO
+#n 6038
+#h3 54 – VIRGINES ANGLICANAE
+#n 398
+#h3 55 – FILIAE CARITATIS
+#n 4414
+#h3 56 – SORORES A MATRE DOLOROSA
+#n 1189
+#h3 57 – CETERAE LEGES EX ARGUMENTO VEL CONTEXTU SPECIALES, QUAE AD RELIGIOSOS REFERUNTUR ET IN TABELLA B REPERIUNTUR.
+#pb
+#h2 IV – LAICORUM PERSONAE PHYSICAE ET MORALES, AD QUAS FONTES REFERUNTUR
+#col 563
+#h3 1 – OMNES FIDELES
+#r c. 6, D. LXXXIII
+#r c. 4, C. III, q. 5
+#r c. 1, X (II, 24)
+#r c. 34, X (V, 39)
+#n 73, 74, 276, 399, 409, 625
+#h3 2 – IN EUROPA
+#h4 a – REGIONES MERIDIONALES
+#h5 α – PENINSULA BALCANICA CUM INSULIS ADIACENTIBUS
+#st 1 – Bulgaria
+#pl Bulgari
+#r c. 2, C. XXVII, q. 2
+#r c. 1, C. XXX, q. 3
+#r c. 3, C. XXX, q. 5
+#r c. 24, D. IV, <i>de cons.</i>
+#r c. un., X (IV, 12)
+#st 2 – Dalmatia
+#pl Dalmatiae Rex
+#r c. 16, D. LXXXI
+#st 3 – Graecia <span class="rg">seu</span> Hellas
+#pl Salonitani
+#r c. 2, C. I, q. 6
+#st 4 – Illyria
+#pl Illyrica natio
+#n 432
+#st 5 – Imperium Orientale <span class="rg">seu</span> Byzantinum
+#pl Anastasius (I) Imperator
+#r c. 10, D. XCVI
+#pl Iustinus II (?) Imperator
+#r c. 6, C. II, q. 5
+#col 564
+#pl Michael (III) Imperator
+#r c. 3, D. XII
+#r c. 7, 9, D. XXI
+#r c. 5, D. XCVI
+#r c. 123, C. I, q. 1
+#r c. 2, C. IV, q. 1
+#r c. 3, C. IV, q. 4
+#r c. 10, 21, C. IX, q. 3
+#r c. 35, C. XXIV, q. 1
+#n 25
+#pl Alexius (III) Imperator
+#r c. 6, X (I, 33)
+#h5 β – PENINSULA ITALICA CUM INSULIS ADIACENTIBUS
+#st 6 – Italia
+#pl Maxentius Tyrannus
+#r c. 1, D. XVII
+#pl Maximus
+#r c. 6, D. LXXXI
+#pl Severus Imperator
+#r c. 6, D. LXXXI
+#pl Narsa Patricius et Dux
+#r c. 43, C. XXIII, q. 5
+#pl Italiae populus
+#r c. 15, D. LXXXI
+#r c. 12, C. XVII, q. 4
+#n 609
+#pl Siciliae Dux
+#r c. 1, X (II, 12)
+#pl Romanus
+#pl Siciliae Defensor
+#r c. 39, C. XI, q. 1
+#r c. 1, X (I, 39)
+#col 565
+#pl Beneventani Consules
+#r c. 28, X (II, 20)
+#pl Beneventanus populus
+#r c. 28, X (II, 20)
+#pl Bononien. Doctores Decretorum
+#r c. 31, X (V, 39)
+#pl Lucanus (Lucen.) populus
+#r c. 9, C. I, q. 3
+#pl Mediolanen. populus
+#r c. 1, D. XXII
+#r c. 18, D. LXXXI
+#r c. 6, C. IX, q. 1
+#pl Mutinen. Dux
+#n 462, 463
+#pl Neapolitani cives
+#r c. 4, D. XLVII
+#pl Adrianus
+#pl Panormitanus Notarius
+#r c. 21, C. XXVII, q. 2
+#pl Ubaldus
+#pl Pisanus civis
+#r c. 10, X (I, 38)
+#pl Romanus populus
+#r c. 1, X (III, 8)
+#pl Sabinen. Iudex
+#r c. 41, X (II, 20)
+#pl Tarentina plebs
+#r c. 17, D. IV, <i>de cons.</i>
+#pl Tudertini Consules
+#r c. 19, X (II, 24)
+#pl Tudertinus populus
+#r c. 19, X (II, 24)
+#pl Veliterni (Veliternen.) Iudices
+#r c. 11, X (III, 26)
+#pl Viterbien. Iudex
+#r c. 3, X (II, 18)
+#col 566
+#pl Petrus
+#pl Viterbien, civis
+#r c. 10, X (II, 22)
+#h5 γ – PENINSULA HISPANICA CUM INSULIS ADIACENTIBUS
+#st 7 – Hispania
+#pl Reccaredus (I)
+#pl Wisigothorum Rex
+#r c. 1, X (II, 19)
+#pl Carolus (III)
+#pl Hispaniarum Rex
+#n 454
+#pl Ioannes Defensor
+#r c. 7, C. II, q. 1
+#r c. 38, C. XI, q. 1
+#r c. 3, C. XVI, q. 6.
+#r c. 2, X (II, 20)
+#pl Aragoniae Rex
+#r c. 18, X (II, 24)
+#pl Sanctis
+#pl Aragonum Rex
+#r c. 3, C. XXXI, q. 2
+#h4 b – REGIONES OCCIDENTALES
+#st 8 – Gallia
+#pl Theodoricus (I)
+#pl Francorum Rex
+#r c. 28, C. I, q. 1
+#pl Theodobertus (I)
+#pl Francorum Rex
+#r c. 28, C. I, q. 1
+#pl Brunchilda
+#pl Francorum Regina
+#r c. 1, D. LXI
+#r c. 2, D. C
+#r c. 7, C. II, q. 5.
+#pl Carolus (II) Rex
+#r c. 16, C. II, q. 1
+#col 567
+#r c. 6, C. VI, q. 4
+#r c. 29, C. XVI, q. 7
+#pl Ludovicus (II vel III) Rex
+#r c. 17, C. XVI, q. 3
+#pl Philippus (I) Rex
+#r c. 3, X (II, 24)
+#pl Philippus (II) Rex
+#r c. 7, X (I, 30)
+#r c. 43, X (II, 28)
+#pl Ludovicus (VIII) Rex
+#r c. 3, X (II, 10)
+#pl Galli
+#r c. 10, C. III, q. 9
+#pl Corsicae Defensor
+#r c. 4, X (II, 2)
+#pl Blesen. Comitissa
+#r c. 24, X (V, 40)
+#pl Parisien. Doctores
+#r c. 11, X (I, 2)
+#pl Parisien. Scholares
+#r c. 7, X (I, 38)
+#pl Tolosanus Comes
+#r c. 26, X (V, 40)
+#h4 c – REGIONES SEPTENTRIONALES
+#st 9 – Britannia Maior
+#pl Salomon
+#pl Brittorum Rex
+#r c. 10, C. III, q. 6
+#pl Henricus (II) Rex
+#r c. 3, X (II, 1)
+#pl Anglorum Regina
+#r c. 9, X (III, 3)
+#pl Scotiae Rex
+#r c. 6, X (III, 49)
+#col 568
+#h4 d – REGIONES CENTRALES
+#st 10 – Austria
+#pl Carinthiae Dux
+#r c. 34, X (I, 6)
+#st 11 – Germania
+#pl Lotharius (I) (?) Rex
+#r c. 4, D. LXIII
+#r c. 3, 96, C. XI, q. 3
+#r c. 19, C. XXIV, q. 3
+#pl Guglielmus II Imperator Rex
+#n 607
+#pl Teutonici
+#r c. 15, D. LXXXI
+#st 12 – Hungaria
+#pl Hungariae Regina
+#r c. 8, X (III, 40)
+#st 13 – Waldenses
+#n 30
+#h3 3 – IN ASIA
+#st 14 – Persia
+#pl Persae
+#n 436
+#h3 4 – IN AFRICA
+#st 15 – Algarbii
+#n 297, 310, 352, 360, 370, 373, 405
+#st 16 – Sarracenorum captivi
+#r c. 2, X (IV, 21)
+#st 17 – Aegyptus
+#pl Aegypti fideles
+#r c. 4, C. II, q. 2
+#r c. 1, 2, C. III, q. 3
+#pl Alexandrini fideles
+#r c. 4, C. II, q. 2
+#h3 5 – FIDELIUM ASSOCIATIONES
+#st 1 – Tertii Ordines Saeculares
+#n 4920
+#col 569
+#pl Tertiarii Franciscales
+#n 586, 588, 2038, 4427, 6175
+#st 2 – Confraternitates
+#n 151
+#pl Romana
+#pl Archiconfraternitas Doctrinae Christianae
+#n 4953
+#st 3 – Sodalitia et Piae Uniones
+#pl Sodalitas B. M. V. a Salute et S. Ioseph
+#n 5108
+#col 570
+#pl Sodalitas B. M. V. de succursu|contra infideles
+#pl Ianuen.
+#n 421
+#pl Pia Unio SS. Rosarii
+#n 1253
+#h3 6 – CETERAE LEGES EX ARGUMENTO VEL EX CONTEXTU SPECIALES, QUAE AD LAICOS REFERUNTUR ET IN TABELLA B REPERIUNTUR.
+#h2 V – ORIENTALIUM ECCLESIAE RITUUM PERSONAE, AD QUAS FONTES REFERUNTUR
+#h3 1 – ORIENTALES PATRIARCHAE
+#n 4798
+#h3 2 – ORIENTALES EPISCOPI
+#r c. 2, D. XVII
+#r c. 12, D. XCVI
+#r c. 17, C. II, q. 6
+#r c. 2, C. III, q. 1
+#r c. 9, C. III, q. 6
+#r c. 1, C. IV, q. 4
+#r c. 3, 4, C. VI, q. 1
+#r c. 31, C. XI, q. 1
+#r c. 18, D. III, <i>de cons.</i>
+#n 533, 1076, 1112, 1128, 4863, 4871, 4923
+#h3 3 – ORIENTALES DELEGATI AP.
+#n 4871, 4899
+#h3 4 – ORIENTALES MISSIONARII
+#n 4507
+#h3 5 – ORIENTALES OMNES
+#r c. 5, C. II, q. 2
+#r c. 9, 10, C. II, q. 6
+#n 35, 51, 52, 531, 546, 627, 698, 710, 739, 1178, 4446, 4447, 4449, 4453, 4522, 4532, 4555, 4566, 4909, 4920, 6450
+#h3 6 – ARMENI
+#pl Armenorum Patriarcha
+#n 4867
+#pl Armeni omnes
+#n 40, 42, 52, 437, 546, 556, 562, 770, 774, 4453, 4754
+#pl Constantinopolitani Armeni
+#n 483, 516, 555
+#h3 7 – COPHTI
+#pl Cophti Sacerdotes
+#n 4627
+#pl Cophti omnes
+#n 54, 870
+#pl Aegypti Cophti
+#n 357, 407
+#col 571
+#h3 8 – GRAECI
+#n 35, 51, 146, 298, 438, 739, 786, 813, 4487
+#h3 9 – GRAECO-RUMENI
+#pl Graeco-Rumeni Episcopi
+#n 4843
+#pl Graeco-Rumeni omnes
+#n 1073
+#pl Alba-Iulien. Episcopus
+#n 4842
+#pl Fogarasien. Episcopus
+#n 4842
+#h3 10 – GRAECO-RUTHENI
+#pl Statuum Foederatorum Americae Septentrionalis
+#pl Graeco-Rutheni
+#n 4935
+#h3 11 – GRAECO-MELCHITAE
+#pl Graeco-Melchitarum Patriarcha
+#n 4800
+#pl Graeco-Melchitae omnes
+#n 338, 366, 781, 4514, 4768, 4779
+#h3 12 – ITALO-GRAECI
+#n 179, 328
+#col 572
+#h3 13 – SYRI
+#pl Syrorum Patriarchae Vicarius
+#n 4670
+#h3 14 – SYRO-CHALDAEI
+#n 4446, 4576
+#h3 15 – SYRO-MARONITAE
+#n 335, 4555, 4566
+#pl Libanen. Monachi
+#n 4931
+#h3 16 – SYRO-MALABARI
+#n 4752
+#pl Syro-Malabaricarum Missionum
+#pl Superiores
+#n 4583
+#pl Syro-Malabaricae Missiones
+#n 4505
+#h3 17 – SLAVI
+#n 6212, 6285, 6307, 6356
+#h3 18 – CETERAE LEGES EX ARGUMENTO VEL EX CONTEXTU SPECIALES, QUAE AD RITUS ORIENTALES REFERUNTUR ET IN TABELLA B REPERIUNTUR.

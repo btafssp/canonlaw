@@ -1,0 +1,78 @@
+#col 411
+#h5 β – PENINSULA ITALICA CUM INSULIS ADIACENTIBUS
+#st 12 – Italia[fn1]
+#r c. 1, D. XVII
+#r c. 1, D. LXVII
+#r c. 6, 15, D. LXXXI
+#r c. 21, C. II, q. 1
+#r c. 15, C. II, q. 7
+#r c. 6, C. III, q. 5
+#r c. 1, C. V, q. 6
+#r c. 12, C. XVII, q. 4
+#r c. 43, C. XXIII, q. 5
+#r c. 2, C. XXXV, q. 5
+#r c. 21, D. I, <i>de cons.</i> (?),
+#r c. 16, X (II, 1)
+#n 331, 345, 363, 429, 478, 508, 512, 514, 534, 536, 561, 562, 564, 569, 572, 575, 583, 599, 609, 615, 616, 629, 647, 650, 676, 1045, 1596, 1812, 1826, 2021, 2024, 2031, 2084, 4227, 4280, 4304, 5633, 6416, 6427
+#sb Aemilia
+#n 527
+#sb Apulia
+#r c. 7, D. LXI
+#n 6346
+#sb Bruttii
+#r c. 1, D. LV
+#sb Calabria
+#r c. 7, D. LXI
+#r c. 28, X (II, 28) (?)
+#sb Campania
+#r c. 61, D. I, <i>de poenit.</i>
+#r c. 4, D. V, <i>de cons.</i>
+#n 330
+#sb Corsica
+Vide in Gallia.
+#sb Etruria
+#n 512
+#sb Liguria
+#n 610
+#fn 1 Italia hic intelligitur geographice, non politice.
+#col 412
+#sb Longobardia
+#r c. 10, X (V, 31)
+#n 610
+#sb Lucania
+#r c. 5, D. XXXIII
+#r c. 1, D. XXXVI
+#r c. 59, D. L
+#r c. 1, D. LV
+#r c. 8, D. LXXVII
+#r c. 2, D. LXXXVIII
+#r c. 13, D. XCIII
+#r c. 2, D. XCV
+#r c. 6, 99, C. I, q. 1
+#r c. 1, C. XIV, q. 4
+#sb Maritima Provincia
+#n 330
+#sb Melita
+Vide in Britannia Maiore.
+#sb Neapolitanum Regnum
+#n 1793, 1984
+#sb Pedemontana Provincia
+#n 610
+#sb S. Marino
+#n 2836
+#sb Sardinia
+#r c. 9, X (II, 24)
+#n 466, 467, 509, 610, 2977, 5393
+#sb Sicilia
+#r c. 1, D. XXXI
+#r c. 10, 11, C. III, q. 4
+#r c. 13, C. III, q. 9
+#r c. 39, C. XI, q. 1
+#r c. 52, C. XII, q. 2
+#r c. 1, C. XIV, q. 4
+#r c. 3, C. XXVII, q. 1 (?)
+#r c. 4, C. XXXI, q. 2
+#r c. 12, 13, D. IV, <i>de cons.</i>
+#r c. 1, X (I, 39)
+#r c. 1, X (II, 12)
+#n 271, 273, 274, 392, 523, 1793, 3193, 3198

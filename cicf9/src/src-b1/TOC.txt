@@ -1,0 +1,559 @@
+@p 9
+INDEX TABELLARUM|
+PROLEGOMENA AD CODICIS IURIS CANONICI FONTIUM TABELLAS|
+A. – TABELLA OMNIUM CODICIS IURIS CANONICI CANONUM FONTIBUS COMPARATORUM|1-12
+I. – Codicis Iuris Canonici canones eorumque paragraphi fontibus carentes|1-12
+1. Liber Primus|
+2. Liber Secundus|1-4
+3. Liber Tertius|5-7
+4. Liber Quartus|7-10
+5. Liber Quintus|10-12
+II. – Reliqui canones cum suis paragraphis qui fontibus nituntur|11,12
+B. – TABELLA OMNIUM CODICIS IURIS CANONICI FONTIUM EIUSDEM CANONIBUS COMPARATORUM|13-328
+I. – Fontes ex Corpore Iuris Canonici|13-118
+1. Ex Decreto Gratiani|13-55
+Prima Pars|13-21
+Secunda Pars|21-50
+Tertia Pars|50-55
+2. Ex Decretalium Collectionibus|55-118
+Decretales Gregorii IX|55-102
+Decretales Bonifacii VIII|102-113
+Constitutiones Clementis V|113-115
+Extravagantes Ioannis XXII|115,116
+Extravagantes Communes|116-118
+II. – Fontes ex Conciliis Generalibus|119-136
+1. Concilium Nicaenum I (a. 325)|119
+2. Concilium Constantinopolitanum I (a. 381)|119
+3. Concilium Ephesinum (a. 431)|119
+4. Concilium Constantinopolitanum II (a. 553)|119
+5. Concilium Nicaenum II (a. 787)|119
+6. Concilium Constantinopolitanum IV (a. 869-870)|119
+7. Concilium Lateranense I (a. 1123)|120
+8. Concilium Lateranense II (a. 1139)|120
+9. Concilium Basileense (a. 1431)|120
+10. Concilium Tridentinum (a. 1545-1563)|120-135
+11. Concilium Vaticanum (a. 1869-1870)|135,136
+III. – Fontes ex Romanis Pontificibus|135-170
+1. S. Clemens I (a. 88-97?)|135
+2. S. Cornelius I (a. 251-253)|135
+3. S. Stephanus I (a. 254-257)|135
+4. S. Damasus I (a. 366-384)|135
+@p 10
+5. S. Siricius (a. 384-399)|135
+6. S. Innocentius I (a. 401-417)|136
+7. S. Zosimus (a. 417-418)|136
+8. S. Bonifacius I (a. 418-422)|136
+9. Pelagius II (a. 579-590)|136
+10. Hadrianus I (a. 772-795)|136
+11. S. Nicolaus I (a. 858-867)|136
+12. S. Leo IX (a. 1048-1054)|137
+13. Innocentius II (a. 1130-1143)|137
+14. Innocentius III (a. 1198-1216)|137
+15. Honorius III (a. 1216-1227)|137
+16. Gregorius IX (a. 1227-1241)|137
+17. Innocentius IV (a. 1243-1254)|137
+18. S. Gregorius X (a. 1271-1276)|137
+19. Ioannes XXII (a. 1316-1334)|137
+20. Benedictus XII (a. 1334-1342)|137
+21. Clemens VI (a. 1342-1352)|138
+22. Martinus V (a. 1417-1431)|138
+23. Eugenius IV (a. 1431-1447)|138,139
+24. Pius II (a. 1458-1464)|139
+25. Sixtus IV (a. 1471-1484)|139
+26. Innocentius VIII (a. 1484-1492)|139
+27. Alexander VI (a. 1492-1503)|139
+28. Iulius II (a. 1503-1513)|139
+29. Leo X (a. 1513-1521)|139,140
+30. Hadrianus VI (a. 1522-1523)|140
+31. Clemens VII (a. 1523-1534)|140
+32. Paulus III (a. 1534-1549)|140
+33. Iulius III (a. 1550-1555)|140
+34. Paulus IV (a. 1555-1559)|140,141
+35. Pius IV (a. 1559-1565)|141
+36. S. Pius V (a. 1566-1572)|141,142
+37. Gregorius XIII (a. 1572-1585)|142,143
+38. Sixtus V (a. 1585-1590)|143
+39. Gregorius XIV (a. 1590-1591)|143
+40. Innocentius IX (a. 1591)|143
+41. Clemens VIII (a. 1592-1605)|143,144
+42. Paulus V (a. 1605-1621)|144
+43. Gregorius XV (a. 1621-1623)|144,145
+44. Urbanus VIII (a. 1623-1644)|145
+45. Innocentius X (a. 1644-1655)|145,146
+46. Alexander VII (a. 1655-1667)|146
+47. Clemens IX (a. 1667-1669)|146
+48. Clemens X (a. 1670-1676)|146
+49. Innocentius XI (a. 1676-1689)|146,147
+50. Alexander VIII (a. 1689-1691)|147
+51. Innocentius XII (a. 1691-1700)|147
+52. Clemens XI (a. 1700-1721)|147,148
+53. Innocentius XIII (a. 1721-1724)|148
+54. Benedictus XIII (a. 1724-1730)|148,149
+55. Clemens XII (a. 1730-1740)|149,150
+56. Benedictus XIV (a. 1740-1758)|150-157
+57. Clemens XIII (a. 1758-1769)|157,158
+58. Clemens XIV (a. 1769-1774)|158
+@p 11
+59. Pius VI (a. 1775-1799)|158
+60. Pius VII (a. 1800-1823)|158
+61. Leo XII (a. 1823-1829)|159
+62. Pius VIII (a. 1829-1830)|159
+63. Gregorius XVI (a. 1831-1846)|159
+64. Pius IX (a. 1846-1878)|159-163
+65. Leo XIII (a. 1878-1903)|163-166
+66. Pius X (a. 1903-1914)|166-169
+67. Benedictus XV (a. 1914-1922)|169,170
+IV. – Fontes ex Curia Romana|169-312
+1. S. C. S. Officii|169-186
+2. S. C. Episcoporum et Regularium|186-204
+3. S. C. Consistorialis|204,205
+4. S. C. de Sacramentis|205,206
+5. S. C. Concilii|206-258
+6. S. C. super Statu Regularium|258,259
+7. S. C. de Religiosis|259,260
+8. S. C. de Propaganda Fide|260-274
+9. S. C. Indulgentiis Sacrisque Reliquiis Praeposita|274-279
+10. S. C. Indicis|279
+11. S. Rituum Congregatio|280-309
+12. S. C. Caeremonialis|309
+13. S. C. pro Negotiis Ecclesiasticis Extraordinariis|309
+14. S. Studiorum Congregatio|309
+15. S. C. de Seminariis et de Studiorum Universitatibus|309
+16. Sacra Poenitentiaria Apostolica|309,310
+17. Secretaria Status Suae Sanctitatis|310
+18. Secretaria Brevium Apostolicorum|310
+19. Variae Regulae in Curia Romana servandae|311,312
+20. Vicariatus Urbis|312
+V. – Fontes ex Libris Liturgicis|313-328
+1. Missale Romanum|313-316
+2. Pontificale Romanum|316-319
+3. Caeremoniale Episcoporum|319-321
+4. Rituale Romanum|321-328
+C. – TABELLA AUCTORUM SEU LEGISLATORUM FONTIUM CODICIS|
+IURIS CANONICI|329-404
+I. – Sacra Scriptura|329
+1. Textus|329
+2. Glossa ad Vulgatam|329
+II. – Canones Apostolorum|329,330
+III. – Concilia Particularia|330-345
+a. – In Asia:|
+1. Concilium Ancyranum (a. 314)|330
+2. Concilium Neocaesariense (c. a. 314)|330
+3. Concilium Antiochenum (a. 341)|330
+4. Concilium Sardicense (a. 343-344)|330
+@p 12
+5. Concilium Laodicense (intra aa. 343-381)|331
+6. Concilium Gangrense (c. a. 350)|331
+b. – In Africa:|
+7. Concilium Carthaginiense I (intra aa. 345-348)|331
+8. Concilium Carthaginiense II (a. 390)|331
+9. Concilium Carthaginiense III (a. 397)|331
+10. Concilium Carthaginiense V (a. 401)|332
+11. Concilium Milevitanum II (a. 402)|332
+12. Concilium Carthaginiense XI (a. 407)|332
+13. Concilium Carthaginiense XV (a. 417)|332
+14. Concilium Carthaginiense XVI (a. 418)|332
+15. Concilium Carthaginiense XVII (a. 419)|332
+16. Concilium Africanum seu Carthaginiense ap. Dionys|332
+17. Statuta ecclesiae antiquae (versus finem saec. V)|332,333
+c. – In Europa:|
+α. – In Hispania:|
+18. Concilium Iliberitanum (a. 305 vel 306)|333
+19. Concilium Caesaraugustanum (a. 380)|333
+20. Concilium Toletanum I (a. 400)|333
+21. Concilium Tarraconense (a. 516)|333
+22. Concilium Gerundense (a. 517)|333
+23. Concilium Toletanum II (a. 527)|334
+24. Concilium Ilerdense (a. 546)|334
+25. Capitula Martini Bracarensis (a. 561 ?)|334
+26. Concilium Bracarense I (a. 563)|334
+27. Concilium Bracarense II (a. 572)|334
+28. Concilium Toletanum III (a. 589)|335
+29. Concilium Hispalense II (a. 619)|335
+30. Concilium Toletanum IV (a. 633)|335
+31. Concilium Toletanum VI (a. 638)|335
+32. Concilium Toletanum VII (a. 646)|335
+33. Concilium Toletanum VIII (a. 653)|335
+34. Concilium Toletanum IX (a. 655)|336
+35. Concilium Toletanum X (a. 656)|336
+36. Concilium Bracarense III (a. 675)|336
+37. Concilium Toletanum XI (a. 675)|336
+38. Concilium Toletanum XII (a. 681)|336
+39. Concilium Toletanum XIII (a. 683)|336
+40. Concilium Toletanum XVI (a. 693)|336
+β. – In Gallia:|
+41. Concilium Arelatense I (a. 314)|336
+42. Concilium Arausicanum I (a. 441)|336
+43. Concilium Vasense (a. 442)|336
+44. Concilium Arelatense II (a. 443 vel 452)|336,337
+45. Concilium Agathense (a. 506)|337
+46. Concilium Aurelianense I (a. 511)|337
+47. Concilium Epaonense (a. 517)|338
+48. Concilium Arelatense IV (a. 524)|338
+49. Concilium Arvernense (a. 535)|338
+50. Concilium Aurelianense III (a. 538)|338
+@p 13
+51. Concilium Aurelianense V (a. 549)|338
+52. Concilium Parisiense III (c. a. 556)|338
+53. Concilium Turonense II (a. 567)|338
+54. Concilium Autissiodorense (a. 578)|338
+55. Concilium Matisconense (a. 581)|338
+56. Concilium Parisiense V (a. 614 ?)|338
+57. Concilium Rothomagense (a. 650?)|339
+58. Concilium Nannetense (a. 658)|339
+59. Concilium Arelatense VI (a. 813)|339
+60. Concilium Cabillonense II (a. 813)|339
+61. Concilium Turonense III (a. 813)|339
+62. Concilium Parisiense VI (a. 829)|339
+63. Concilium Meldense (a. 845)|339,340
+64. Concilium Suessoniense III (a. 852)|340
+65. Concilium Nannetense (a. 895)|340
+66. Concilium Rhemense (a. 895?)|340
+67. Concilium Pictaviense (a. 1078)|340
+68. Concilium Arvernense (a. 1095)|340
+69. Concilium Claramontanum (a. 1095)|340
+70. Concilium Trecense (a. 1107)|340
+71. Concilium Rhemense (a. 1148)|340
+72. Concilium Turonense (a. 1163)|340
+γ. – In Italia:|
+73. Concilium Romanum (a. 380)|340
+74. Concilium Romanum (a. 465)|341
+75. Concilium Romanum (a. 495-496)|341
+76. Concilium Romanum (a. 501 et 503)|341
+77. Concilium Romanum (a. 502)|341
+78. Concilium Romanum (a. 595)|341
+79. Concilium Romanum (a. 601)|341
+80. Concilium Romanum (a. 721)|341
+81. Concilium Romanum (a. 743)|341
+82. Concilium Romanum (a. 769)|341
+83. Concilium Romanum (a. 826 et 854)|341
+84. Concilium Ticinense (a. 855)|342
+85. Concilium Romanum (a. 863)|342
+86. Concilium Ravennatense (a. 877)|342
+87. Concilium Romanum (a. 898)|342
+88. Concilium Romanum (a. 1059)|342
+89. Concilium Romanum (a. 1063)|342
+90. Concilium Romanum (a. 1074)|342
+91. Concilium Romanum (a. 1078)|342
+92. Concilium Romanum (a. 1080)|342
+93. Concilium Melphitanum (a. 1089)|342
+94. Concilium Beneventanum (a. 1091)|342
+95. Concilium Trosleianum (a. 1091)|343
+96. Concilium Placentinum (a. 1095)|343
+97. Concilium Veronense (a. 1184)|343
+δ. – In Germania:|
+98. Concilium Germanicum (a. 742)|343
+99. Concilium Moguntinum (a. 813)|343
+@p 14
+100. Concilium Moguntinum (a. 847)|343
+101. Concilium Moguntinum (a. 851)|343
+102. Concilium Moguntinum (a. 852)|344
+103. Concilium Wormatiense (a. 868)|344
+104. Concilium Moguntinum (a. 888)|344
+105. Concilium Triburiense (a. 895)|344
+106. Concilium Altheimense (a. 916)|344
+107. Concilium Erphesfurtense (a. 932)|344
+108. Concilium Salegundstadtiense (a. 1022)|344
+ε. – In Imperio Orientali seu Byzantino:|
+109. Concilium Constantinopolitanum quini-sextum seu Trullanum (a. 692)|345
+ζ. – In Hibernia:|
+110. Concilium Hibernense|345
+IV. – Concilia Generalia|345-351
+1. Concilium Nicaenum I (a. 325)|345
+2. Concilium Constantinopolitanum I (a. 381)|345
+3. Concilium Ephesinum (a. 431)|345
+4. Concilium Chalcedonense (a. 451)|345,346
+5. Concilium Constantinopolitanum II (a. 553)|346
+6. Concilium Constantinopolitanum III (a. 680-681)|346
+7. Concilium Nicaenum II (a. 787)|346
+8. Concilium Constantinopolitanum IV (a. 869-870)|346,347
+9. Concilium Lateranense I (a. 1123)|347
+10. Concilium Lateranense II (a. 1139)|347
+11. Concilium Lateranense III (a. 1179)|347,348
+12. Concilium Lateranense IV (a. 1215)|348,349
+13. Concilium Lugdunense I (a. 1245)|349
+14. Concilium Lugdunense II (a. 1274)|349
+15. Concilium Viennense (a. 1311-1312)|349,350
+16. Concilium Constantiense (a. 1414-1418)|350
+17. Concilium Basileense-Florentinum (a. 1431, seq.)|350
+18. Concilium Lateranense V (a. 1512-1517)|350
+19. Concilium Tridentinum (a. 1545-1563)|351
+20. Concilium Vaticanum (a. 1869-1870)|351
+V. – Romani Pontifices|351-388
+1. S. Cletus (Anacletus) (a. 76-88?)|351
+2. S. Clemens I (a. 88-97?)|351
+3. S. Evaristus (a. 97-105?)|351
+4. S. Alexander I (a. 105-115?)|351,352
+5. S. Sixtus I (a. 115-125?)|352
+6. S. Telesphorus (a. 125-136?)|352
+7. S. Hyginus (a. 136-140?)|352
+8. S. Pius I (a. 140-155?)|352
+9. S. Anicetus (a. 155-166?)|352
+10. S. Soter (a. 166-174?)|352
+11. S. Eleutherius (a. 174-189)|352
+12. S. Victor I (a. 189-199)|352
+13. S. Zephyrinus (a. 199-217)|353
+14. S. Callistus I (a. 217-222)|353
+15. S. Urbanus I (a. 222-230)|353
+@p 15
+16. S. Pontianus (a. 230-235)|353
+17. S. Anterus (a. 235-236)|353
+18. S. Fabianus (a. 236-250)|353
+19. S. Cornelius I (a. 251-253)|353
+20. S. Lucius I (a. 253-254)|354
+21. S. Stephanus I (a. 254-257)|354
+22. S. Sixtus II (a. 257-258)|354
+23. S. Dionysius (a. 259-268)|354
+24. S. Felix I (a. 269-274)|354
+25. S. Eutychianus (a. 275-283)|354
+26. S. Caius (a. 283-296)|354
+27. S. Marcellinus (a. 296-304)|354
+28. S. Marcellus (a. 307-309)|354
+29. S. Eusebius (a. 309)|355
+30. S. Melchiades (a. 310-314)|355
+31. S. Silvester I (a. 314-335)|355
+32. S. Marcus (a. 336)|355
+33. S. Iulius I (a. 337-352)|355
+34. Felix II (a. 355-365)|355
+35. S. Damasus I (a. 366-384)|355,356
+36. S. Siricius (a. 384-399)|356
+37. S. Anastasius I (a. 399-401)|356
+38. S. Innocentius I (a. 401-417)|356
+39. S. Zosimus (a. 417-418)|356
+40. S. Bonifacius I (a. 418-422)|357
+41. S. Coelestinus I (a. 422-432)|357
+42. S. Leo I (a. 440-461)|357
+43. S. Hilarius (a. 461-468)|358
+44. S. Simplicius (a. 468-483)|358
+45. S. Felix III (a. 483-492)|358
+46. S. Gelasius I (a. 492-496)|358
+47. S. Symmachus (a. 498-514)|359
+48. S. Hormisda (a. 514-523)|359
+49. S. Ioannes I (a. 523-526)|359
+50. S. Felix IV (a. 526-530)|359
+51. S. Silverius I (a. 536-537)|359
+52. Vigilius (a. 537-555)|359
+53. Pelagius I (a. 556-561)|359
+54. Pelagius II (a. 579-590)|360
+55. S. Gregorius I (a. 590-604)|360-362
+56. Bonifacius III (a. 607)|362
+57. Deusdedit (Deodatus) (a. 615-618)|362
+58. S. Martinus I (a. 649-653)|362
+59. S. Agatho (a. 678-681)|362
+60. S. Gregorius II (a. 715-731)|362
+61. S. Gregorius III (a. 731-741)|362
+62. S. Zacharias (a. 741-752)|362
+63. Stephanus III (IV) (a. 768-772)|363
+64. Hadrianus I (a. 772-795)|363
+65. S. Leo III (a. 795-816)|363
+66. S. Paschalis I (a. 817-824)|363
+67. Eugenius II (a. 824-827)|363
+68. Gregorius IV (a. 827-844)|363
+69. S. Leo IV (a. 847-855)|363
+@p 16
+70. S. Nicolaus I (a. 858-867)|363,364
+71. Ioannes VIII (a. 872-882)|364
+72. Stephanus V (VI) (a. 885-891)|365
+73. Ioannes IX (a. 898-900)|365
+74. Gregorius VI (a. 1045-1046)|365
+75. S. Leo IX (a. 1048-1054)|365
+76. Nicolaus II (a. 1059-1061)|365
+77. Alexander II (a. 1061-1073)|365
+78. S. Gregorius VII (a. 1073-1085)|366
+79. Urbanus II (a. 1088-1099)|366
+80. Paschalis II (a. 1099-1118)|366
+81. Callistus II (a. 1119-1124)|366,367
+82. Honorius II (a. 1124-1130)|367
+83. Innocentius II (a. 1130-1143)|367
+84. Eugenius III (a. 1145-1153)|367
+85. Hadrianus IV (a. 1154-1159)|367
+86. Alexander III (a. 1159-1181)|367-370
+87. Lucius III (a. 1181-1185)|370
+88. Urbanus III (a. 1185-1187)|370,371
+89. Gregorius VIII (a. 1187)|371
+90. Clemens III (a. 1187-1191)|371,372
+91. Coelestinus III (a. 1191-1198)|372,373
+92. Innocentius III (a. 1198-1216)|373-376
+93. Honorius III (a. 1216-1227)|376,377
+94. Gregorius IX (a. 1227-1241)|377-379
+95. Innocentius IV (a. 1243-1254)|379
+96. Alexander IV (a. 1254-1261)|379
+97. Urbanus IV (a. 1261-1264)|379
+98. Clemens IV (a. 1265-1268)|380
+99. S. Gregorius X (a. 1271-1276)|380
+100. Nicolaus III (a. 1277-1280)|380
+101. Bonifacius VIII (a. 1294-1303)|380-382
+102. Benedictus XI (a. 1303-1304)|382
+103. Clemens V (a. 1305-1314)|382,383
+104. Ioannes XXII (a. 1316-1334)|383
+105. Benedictus XII (a. 1334-1342)|383
+106. Clemens VI (a. 1342-1352)|383
+107. Urbanus V (a. 1362-1370)|383
+108. Martinus V (a. 1417-1431)|384
+109. Eugenius IV (a. 1431-1447)|384
+110. Pius II (a. 1458-1464)|384
+111. Paulus II (a. 1464-1471)|384
+112. Sixtus IV (a. 1471-1484)|384
+113. Innocentius VIII (a. 1484-1492)|384
+114. Alexander VI (a. 1492-1503)|384
+115. Iulius II (a. 1503-1513)|384
+116. Leo X (a. 1513-1521)|384
+117. Hadrianus VI (a. 1522-1523)|384
+118. Clemens VII (a. 1523-1534)|384
+119. Paulus III (a. 1534-1549)|384
+120. Iulius III (a. 1550-1555)|384
+121. Paulus IV (a. 1555-1559)|385
+122. Pius IV (a. 1559-1565)|385
+123. S. Pius V (a. 1566-1572)|385
+@p 17
+124. Gregorius XIII (a. 1572-1585)|385
+125. Sixtus V (a. 1585-1590)|385
+126. Gregorius XIV (a. 1590-1591)|385
+127. Innocentius IX (a. 1591)|385
+128. Clemens VIII (a. 1592-1605)|385
+129. Paulus V (a. 1605-1621)|385
+130. Gregorius XV (a. 1621-1623)|385
+131. Urbanus VIII (a. 1623-1644)|385
+132. Innocentius X (a. 1644-1655)|385
+133. Alexander VII (a. 1655-1667)|386
+134. Clemens IX (a. 1667-1669)|386
+135. Clemens X (a. 1670-1676)|386
+136. Innocentius XI (a. 1676-1689)|386
+137. Alexander VIII (a. 1689-1691)|386
+138. Innocentius XII (a. 1691-1700)|386
+139. Clemens XI (a. 1700-1721)|386
+140. Innocentius XIII (a. 1721-1724)|386
+141. Benedictus XIII (a. 1724-1730)|386
+142. Clemens XII (a. 1730-1740)|386
+143. Benedictus XIV (a. 1740-1758)|386
+144. Clemens XIII (a. 1758-1769)|387
+145. Clemens XIV (a. 1769-1774)|387
+146. Pius VI (a. 1775-1799)|387
+147. Pius VII (a. 1800-1823)|387
+148. Leo XII (a. 1823-1829)|387
+149. Pius VIII (a. 1829-1830)|387
+150. Gregorius XVI (a. 1831-1846)|387
+151. Pius IX (a. 1846-1878)|387
+152. Leo XIII (a. 1878-1903)|387
+153. Pius X (a. 1903-1914)|387
+154. Benedictus XV (a. 1914-1922)|388
+VI. – Curia Romana|388-390
+1. S. C. S. Officii|388
+2. S. C. Episcoporum et Regularium|388
+3. S. C. Consistorialis|388
+4. S. C. de Sacramentis|388
+5. S. C. Concilii|388
+6. S. C. super Statu Regularium|388
+7. S. C. de Religiosis|389
+8. S. C. de Propaganda Fide|389
+9. S. C. Indulgentiis Sacrisque Reliquiis Praeposita|389
+10. S. C. Indicis|389
+11. S. Rituum Congregatio|389
+12. S. C. Caeremonialis|389
+13. S. C. pro Negotiis Ecclesiasticis Extraordinariis|389
+14. S. Studiorum Congregatio|389
+15. S. C. de Seminariis et de Studiorum Universitatibus|389
+16. Sacra Poenitentiaria Apostolica|389
+17. Secretaria Status Suae Sanctitatis|389
+18. Secretaria Brevium Apostolicorum|390
+19. Vicariatus Urbis|390
+20. S. C. super Disciplina Regulari|390
+21. S. C. pro Ecclesia Orientali|390
+@p 18
+VII. – Sancti Patres|390-395
+1. S. Cyprianus († a. 258)|390
+2. S. Hilarius († a. 366)|390
+3. S. Basilius M. († a. 379)|390
+4. S. Gregorius Nazianzenus († a. 390)|391
+5. S. Ambrosius († a. 397)|391
+6. S. Ioannes Chrysostomus († a. 407)|391,392
+7. S. Hieronymus († a. 420)|392
+8. S. Augustinus († a. 430)|392-394
+9. S. Cyrillus Alexandrinus († a. 444)|394
+10. S. Leo M. († a. 461)|394
+11. S. Caesarius Arelatensis († a. 542)|394
+12. S. Gregorius M. († a. 604)|394
+13. S. Isidorus Hispalensis († a. 636)|394,395
+VIII. – Scriptores Ecclesiastici|395-397
+1. Hermas (c. a. 150)|395
+2. S. Apollonius (saec. II)|395
+3. Origenes († a. 254)|395
+4. Eusebius Emisenus († a. 359)|395
+5. S. Chromatius († a. 406)|395
+6. Rufinus († a. 410)|395
+7. Eucherius († a. 449 vel 454)|395
+8. S. Prosper († saec. V)|395
+9. S. Ennodius († a. 521)|396
+10. S. Fulgentius Ruspensis († a. 533)|396
+11. S. Benedictus Abbas († a. 543)|396
+12. Cassiodorus Abbas († c. a. 570)|396
+13. Iulianus Pomerius († saec. VI)|396
+14. S. Beda Venerabilis († a. 735)|396
+15. Tharasius († a. 787)|396
+16. Paulinus Foroiuliensis († c. a. 794)|396
+17. Haimo seu Haymo († a. 853)|396
+18. Paschasius Radbertus († a. 860)|396
+19. Anastasius Bibliothecarius († c. a. 879)|397
+20. Hincmarus Rhemensis († a. 882)|397
+21. Ioannes Diaconus († a. 882)|397
+22. Humbertus Card. († a. 1061)|397
+23. S. Petrus Damianus († a. 1072)|397
+24. Lanfrancus († a. 1089)|397
+IX. – Auctores Collectionum legum ecclesiasticarum ipsaeve Collectiones|397-400
+1. Theodulfus Aurelianensis († a. 821)|397
+2. Ahyto Basileensis († a. 836)|397
+3. Benedictus Levita (intra aa. 825-847)|398
+4. Capitula Angilramni (medio saec. IX)|398,399
+5. Collectio Canon. Pseudoisidori (medio saec. IX)|399
+6. Canones et Libri Poenitentiales (saec. IX)|399
+7. Rabanus Maurus († a. 856)|400
+8. Herardus Turonensis († c. a. 870)|400
+9. Abbo Floriacensis († a. 1004)|400
+10. Burchardus Wormatiensis († a. 1023)|400
+11. Gratianus (post a. 1140)|400
+@p 19
+X. – Antiqui Libri Liturgici|400
+1. Liber Diurnus (saec. VII-VIII)|400
+2. Ordo Romanus (saec. VIII)|400
+3. Pontificale Romanum|400
+XI. – Auctores Collectionum legum civilium ipsaeve Collectiones|401-403
+1. Lex Romana Wisigothorum (a. 506)|401
+2. Iustiniani Institutiones (a. 533)|401
+3. Iustiniani Digesta (a. 533)|401
+4. Iustiniani Codex novus (a. 534)|401
+5. Iuliani epitome (a. 533)|402
+6. Liber authenticorum|402
+7. Collectio Novellarum|402
+8. Constitutiones Sirmundi|402
+9. Lex German. Regis Rotharis|402
+10. S. Ansegisus († a. 833)|402
+11. Capitularia Regum Francorum et Constitutiones Regum German|402,403
+12. Constit. Lamberti Imp. (a. 898)|403
+13. Lex Friderici II Imp. (a. 1212-1250)|403
+XII. – Fontes incertae originis|403,404
+D. – TABELLA LOCORUM, AD QUAE CODICIS IURIS CANONICI FONTES REFERUNTUR|405-500
+I. – Fontes, qui ad omnia loca referuntur|405,406
+1. Concilia Generalia|405
+2. Decreta Urbis et Orbis|405
+3. Decreta Generalia|406
+4. Ceterae leges generales|406
+II. – Fontes, qui ad singulas mundi partes referuntur|405-500
+1. – In Europa:|
+a. – Regiones Meridionales|405-454
+α. – Peninsula Balcanica cum insulis adiacentibus|405-410
+1. Albania|405,406
+2. Bosnia-Herzegovina|406,407
+3. Bulgaria|407
+4. Dalmatia|407,408
+5. Dardania|408
+6. Graecia seu Hellas|408,409
+7. Illyria|409
+8. Imperium Orientale seu Byzantinum|410
+9. Montenegro|410
+10. Servia|410
+11. Rumenia|410
+β. – Peninsula Italica cum insulis adiacentibus|411-446
+12. Italia|411-446
+γ. – Peninsula Hispanica cum insulis adiacentibus|447-454
+13. Hispania|447-453
+14. Lusitania (Portugallia)|453,454
