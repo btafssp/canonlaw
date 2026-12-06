@@ -16,7 +16,7 @@ if fx.exists():
             else: FIX[(int(p),int(col),kr)]=final
 NAMES={'B':'TABELLA B','C':'TABELLA C'}
 TITLES={'B':'B – TABELLA FONTIUM|QUAE IN CODICIS CANONIBUS ALLEGANTUR','C':'C – TABELLA AUCTORUM SEU LEGISLATORUM|FONTIUM CODICIS IURIS CANONICI'}
-def esc(s): return html.escape(s,quote=False)
+from common import esc
 def pilot_pages(kind,p0,p1):
     return [p for p in range(p0,p1+1) if (W/f'src/p{p:03d}.txt').exists() and not (W/f'b1/p{p:03d}.json').exists()]
 stats=dict(entries=0,flag_open=0,fixed=0)

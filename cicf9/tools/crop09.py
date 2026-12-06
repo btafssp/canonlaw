@@ -2,7 +2,7 @@ import json,re,sys,difflib,xml.etree.ElementTree as ET
 from PIL import Image,ImageDraw
 spec=json.load(open('tmp/spec09.json')); outd='tmp/strips09'
 import os; os.makedirs(outd,exist_ok=True)
-def tag(e): return e.tag.split('}')[-1]
+from common import tag
 cache={}
 def lines(p):
   if p in cache: return cache[p]

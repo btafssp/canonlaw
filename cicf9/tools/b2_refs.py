@@ -191,4 +191,4 @@ def _fits(seq,i,k):
     return (not L or L[-1][0]<k[0]) and (not Rr or k[0]<Rr[0][0])
 def _sim(a,b):
     import difflib; return difflib.SequenceMatcher(None,a,b).ratio()
-def fmt(lst): return '; '.join(f'{c}'+(f' § {", ".join(map(str,ss))}' if ss else '') for c,ss in lst)
+from common import fmt_refs as fmt

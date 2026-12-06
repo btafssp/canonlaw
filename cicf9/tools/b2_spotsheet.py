@@ -4,7 +4,7 @@ from PIL import Image,ImageDraw,ImageFont
 src=sys.argv[1] if len(sys.argv)>1 else 'logs/spotcheck-b2.tsv'
 rows=list(csv.DictReader(open(src),delimiter='\t'))
 F=ImageFont.truetype('/System/Library/Fonts/Supplemental/Arial.ttf',22)
-def tag(e): return e.tag.split('}')[-1]
+from common import tag
 _c={}
 def lines(p):
     if p not in _c:
