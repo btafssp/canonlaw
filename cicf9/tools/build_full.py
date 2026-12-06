@@ -2,14 +2,14 @@
 Order: Prolegomena, Index Tabellarum (src-b1 + src-b2 TOC), Tab. A, Tab. B 13-328, Tab. C, D, E, Index F, Tab. G, one Corrigenda.
 usage: ~/.venvs/kraken/bin/python tools/build_full.py OUT.pdf"""
 import sys, re, pathlib, importlib.util
-W=pathlib.Path(__file__).resolve().parent.parent; sys.path.insert(0,str(W/'tools'))
+from paths import WORK as W, TOOLS
 def mod(n):
     s=importlib.util.spec_from_file_location(n,W/f'tools/{n}.py'); m=importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
 b1=mod('build_b1'); b2=mod('build_b2'); import corrig
 t1=b1.toc(); t2=b2.toc()
 toc=t1[:-len('</section>')]+t2.split('>',1)[1]          # one continuous Index Tabellarum
-TITLE=(W/'tools/title.html').read_text().replace('Clean-text edition (pilot)','Clean-text edition (complete volume)').replace('Original column numbers (and page numbers of the Prolegomena) are given in the margin in red.','Original column numbers are given in the page header, odd column left and even column right, as in the original.')
-TCSS=''.join(l+'\n' for l in (W/'tools/book.css').read_text().splitlines()[8:32] if not l.startswith(('@page :footnote','html')))
+TITLE=(TOOLS/'title.html').read_text().replace('Clean-text edition (pilot)','Clean-text edition (complete volume)').replace('Original column numbers (and page numbers of the Prolegomena) are given in the margin in red.','Original column numbers are given in the page header, odd column left and even column right, as in the original.')
+TCSS=''.join(l+'\n' for l in (TOOLS/'book.css').read_text().splitlines()[8:32] if not l.startswith(('@page :footnote','html')))
 TCSS+='.sc{font-variant:small-caps}.til{position:relative;display:inline-block}.til::after{content:"˜";position:absolute;left:0;right:0;text-align:center;top:.03em;font-size:1.15em;line-height:1;font-variant:normal}'
 TCSS+='@page :nth(1 of prol){counter-reset:page 5}'
 

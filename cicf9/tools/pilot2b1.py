@@ -1,7 +1,7 @@
 """Convert proofread pilot source pages (src/pNNN.txt) to b1/pNNN.json so batches can include them."""
 import json,sys,pathlib
 sys.path.insert(0,str(pathlib.Path(__file__).parent)); from b1_parse import parse_refs_tess
-W=pathlib.Path(__file__).resolve().parent.parent
+from paths import WORK as W
 for p in map(int,sys.argv[1:]):
     ents=[]
     for l in (W/f'src/p{p:03d}.txt').read_text().splitlines():

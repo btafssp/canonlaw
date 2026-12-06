@@ -1,8 +1,8 @@
 """Tabella A remainder (pp 31-32, cols 9-12) -> src-b2/A.txt (pilot src format: #col/#h3/#can/plain 'NNNN § a, b').
 Readers: Kraken lines (primary) + Tesseract words (second); rule: canons strictly increasing, 1950..2414."""
 import json, re, sys, pathlib
-W=pathlib.Path(__file__).resolve().parent.parent
-sys.path.insert(0,str(W/'tools')); import b2_num as NUM
+from paths import WORK as W
+import b2_num as NUM
 SEC=r'[5689S§s)\]$]'
 def parse(t):
     t=t.replace('»','').replace('"','').strip()

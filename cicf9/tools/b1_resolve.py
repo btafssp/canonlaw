@@ -3,7 +3,7 @@ usage: b1_resolve.py KIND(B|C) first_col pages..."""
 import json, os, re, sys
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from b1_parse import parse_refs_tess, kr_candidates, choose_kr, ok_list, fmt_refs, NUMFIX
-W=os.environ.get('CICF9_WORK',os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from paths import WORK as W
 CAN=re.compile(r'\s*[-—–]?\s*[cC]?an\.?\s*',)
 def split_can(t):
     # refs start at the first 'dash can.'; if what follows is 'N - can.' (a council/Trent canon number in the label,

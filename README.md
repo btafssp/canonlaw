@@ -10,7 +10,7 @@ Clean-text editions of canon-law sources, by Brian T. Austin.
 
 ### Rebuilding
 
-`cicf9/tools/` holds the pipeline scripts (`build_full.py`, `paginate.py`, `fit_pairs.py`, `title.html`, `book.css`, and the parsing/resolving helpers); `cicf9/src/` holds the corrected source text; `cicf9/fonts/` holds EB Garamond (SIL Open Font License). Page images and OCR intermediates are not included — download the scan from [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k9735668j) and set `CICF9_WORK` to your work folder.
+`cicf9/tools/` holds the pipeline scripts (`build_full.py`, `paginate.py`, `fit_pairs.py`, `title.html`, `book.css`, and the parsing/resolving helpers); `cicf9/src/` holds the corrected source text; `cicf9/fonts/` holds EB Garamond (SIL Open Font License). Page images and OCR intermediates are not included — download the scan from [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k9735668j) and set `CICF9_WORK` to your work folder. Every script reads it through `cicf9/tools/paths.py` (Python) or `cicf9/tools/config.sh` (shell); CI fails if a script hard-codes its own folder.
 
 ## Credit and license
 

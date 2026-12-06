@@ -4,7 +4,7 @@ single-digit old-style confusions; a Viterbi pass picks the ascending sequence w
 Score: Kraken parse +2, Tesseract parse +2, plain-'§' parse +1, cited in batch 1/C (cross-ref) +1,
 excluded by Tabella A-I (canon/§ without fontes) -6, confusion substitution -2.5 (or glyph-confirmed +1)."""
 import re, json, pathlib, math, collections
-W=pathlib.Path(__file__).resolve().parent.parent
+from paths import WORK as W
 NUMFIX=str.maketrans({'I':'1','l':'1','|':'1','i':'1','o':'0','O':'0','ó':'6','$':'§','S':'§','s':'§',')':'§','(':'§','}':'§','/':'§'})
 CONF={'0':'96','9':'04','1':'74','3':'85','5':'36','6':'50','8':'36','4':'91','7':'1','2':'7'}
 MARK='§5896'

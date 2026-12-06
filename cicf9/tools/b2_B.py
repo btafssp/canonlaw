@@ -2,7 +2,7 @@
 Refs: b2_refs.resolve_list (both readers + rules + cross-ref + glyph). Labels: N. sequence.
 Every non-trivial decision -> logs/b2-autoresolved.tsv (via b2_num.log/save)."""
 import json,re,sys,pathlib,subprocess
-W=pathlib.Path(__file__).resolve().parent.parent; sys.path.insert(0,str(W/'tools'))
+from paths import WORK as W
 import b2_refs as R, b2_glyph as G, b2_num as NUM
 from b2_resolve import split_can, norm_label
 STAMP=re.compile(r'^\W*\d*\s*[-–—]\s*Vol\.\s*IX\.?\s*$|BIBLIOTH|FACUL|CANGN|CANONIQ|DROIT C|INST[IH]T|PA[RE]IS')

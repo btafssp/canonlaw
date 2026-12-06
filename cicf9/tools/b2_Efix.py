@@ -1,7 +1,7 @@
 # image-checked repairs for src-b2/E.txt (run after b2_D.py); logged to logs/b2-autoresolved.tsv (tag Efix)
 import re
 from pathlib import Path
-W=Path.home()/'scans-work-cicf9'; f=W/'src-b2/E.txt'; L=f.read_text().splitlines(); LOG=[]
+from paths import WORK as W; f=W/'src-b2/E.txt'; L=f.read_text().splitlines(); LOG=[]
 REP={'#pl 5, X (IV, 4).|c.':['#r c. 5, X (IV, 4)'],'#pl (V, 18)':['#r c. 5, X (V, 18)'],'#pl C.':[],
  '#pl X (IV, 2)':['#r c. 5, X (IV, 2)'],'#h3 1 – OMNES EPISCOPI C. S. D. XXXII':['#h3 1 – OMNES EPISCOPI','#r c. 5, D. XXXII'],
  '#h3 1 – OMNES FIDELES 6. 6. D. LXXXIII':['#h3 1 – OMNES FIDELES','#r c. 6, D. LXXXIII'],'#pl 1 N. 4920':['#n 4920'],

@@ -1,8 +1,8 @@
 """Batch 1 exports from src-b1/{B,C,TOC}.txt + logs/emendations.tsv (matches build_b1.py PDF text).
 Run: ~/.venvs/kraken/bin/python tools/export_b1.py"""
 import re,pathlib,difflib,sys
-W=pathlib.Path(__file__).resolve().parent.parent; X=W/'export'
-sys.path.insert(0,str(W/'tools')); import corrig
+from paths import WORK as W; X=W/'export'
+import corrig
 EM=corrig.load()
 def clean(s): return re.sub(r'VI[°ºo](?![a-z])','VIº',re.sub(r'\^\d+','',s)).strip()
 def emend(s,col):

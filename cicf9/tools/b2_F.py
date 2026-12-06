@@ -1,7 +1,7 @@
 # Index F (pp 317-336) + Tabella G (p337) -> src-b2/F.txt ; logs number fixes to logs/b2-autoresolved.tsv (tag F)
 import json,re,sys
 from pathlib import Path
-W=Path.home()/'scans-work-cicf9'; LOG=[]
+from paths import WORK as W; LOG=[]
 def lg(p,col,ocr,new,meth,conf,ctx): LOG.append(f'F\t{p}\t{col}\tindex col-ref\t{ocr}\t{new}\t{meth}\t{conf:.2f}\t{ctx}')
 def fixnum(tok,p,col,ctx):
     t=tok.replace('o','0').replace('O','0').replace('I','1').replace('l','1').replace('S','5')

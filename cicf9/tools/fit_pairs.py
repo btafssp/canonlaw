@@ -1,9 +1,9 @@
 """Build, find column pairs whose page spilled (header pair repeated on >1 page), tighten those pages (tight.json), repeat.
 Column numbers sit in the page header: left = 2k-1, right = 2k."""
 import subprocess,json,sys,pathlib,pymupdf
-W=pathlib.Path(__file__).resolve().parent.parent; TF=W/'tools/tight.json'; out=sys.argv[1]
+from paths import WORK as W, TOOLS; TF=TOOLS/'tight.json'; out=sys.argv[1]
 for it in range(10):
-    subprocess.run([sys.executable,str(W/'tools/build_full.py'),out],check=True,capture_output=True)
+    subprocess.run([sys.executable,str(TOOLS/'build_full.py'),out],check=True,capture_output=True)
     d=pymupdf.open(out); pages={}
     for i,p in enumerate(d):
         for b in p.get_text('dict')['blocks']:

@@ -1,6 +1,6 @@
 """Batch 2 number resolution helpers + the auto-resolve log (logs/b2-autoresolved.tsv)."""
 import re, pathlib, json
-W=pathlib.Path(__file__).resolve().parent.parent
+from paths import WORK as W
 NUMFIX=str.maketrans({'I':'1','l':'1','|':'1','i':'1','o':'0','O':'0','ó':'6','s':'5','S':'5','B':'8','Z':'2','z':'2','g':'9','q':'9'})
 # old-style figures: the usual Kraken/Tesseract confusions
 CONF={'0':'96803','9':'0475','1':'74','3':'85','5':'368','6':'508','8':'360','4':'91','7':'1','2':'7'}

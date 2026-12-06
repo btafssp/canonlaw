@@ -6,8 +6,7 @@ Log: logs/b2-autoresolved.tsv parts D/E."""
 import re, sys, json, pathlib
 import numpy as np
 from PIL import Image
-W=pathlib.Path(__file__).resolve().parent.parent
-sys.path.insert(0,str(W/'tools'))
+from paths import WORK as W
 import b2_num as NUM, b2_glyph as G
 from b1_parse import tess_text_for
 NMAX=6464; NOTOC=False

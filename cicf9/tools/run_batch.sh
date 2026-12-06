@@ -2,7 +2,8 @@
 # Low-memory, resumable CICF 9 batch driver: ONE page, ONE process at a time.
 # Usage: tools/run_batch.sh [pages...]   (default: batch 1 = p035-097, p189-228)
 # Images are already single JPEGs in img/ (one per PDF page; no PDF rasterizing).
-cd ~/scans-work-cicf9 || exit 1
+. "$(dirname "$0")/config.sh"
+cd "$WORK" || exit 1
 LOCK=logs/run_batch.lock
 [ -e "$LOCK" ] && kill -0 "$(cat $LOCK)" 2>/dev/null && { echo "already running"; exit 1; }
 echo $$ > "$LOCK"; trap 'rm -f "$LOCK"' EXIT

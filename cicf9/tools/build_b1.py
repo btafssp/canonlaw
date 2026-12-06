@@ -2,8 +2,8 @@
 src-b1/TOC.txt (Gallica pp. 9-19), src-b1/B.txt (cols 13-140), src-b1/C.txt (cols 329-404)
 usage: build_b1.py OUT.pdf [--only SPEC ...]   SPEC = TOC | B[:c0-c1,c0-c1...] | C[:...]   (default: everything)"""
 import re, sys, html, pathlib
-W=pathlib.Path(__file__).resolve().parent.parent
-sys.path.insert(0,str(W/'tools')); import corrig
+from paths import WORK as W
+import corrig
 EMR=corrig.load()
 def esc(s): return html.escape(s,quote=False)
 def vi(s): return re.sub(r'VI[°ºo](?![a-z])','VI<span class="ord">o</span>',s)     # item 10: ordinal indicator at render

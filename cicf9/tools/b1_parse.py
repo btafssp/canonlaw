@@ -2,7 +2,7 @@
 Numbers: Kraken is primary; Tesseract confirms. '§' that Kraken reads as 5/8/S is recovered.
 Each ref list is resolved by (1) agreement, (2) rules (range 1-2414, ascending, § 1-9), (3) flag."""
 import json, os, re, sys, statistics
-W=os.environ.get('CICF9_WORK',os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from paths import WORK as W
 SECT=set('5 8 S $ § s 9 6 ó'.split())
 def ln(p): return json.load(open(f'{W}/lines/p{p:03d}.json'))
 def tw(p): return json.load(open(f'{W}/tess/p{p:03d}.json'))
