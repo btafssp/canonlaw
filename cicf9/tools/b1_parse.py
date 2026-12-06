@@ -62,7 +62,7 @@ def ok_list(lst):
         if any(not 1<=x<=9 for x in ss) or ss!=sorted(set(ss)): return False
         prev=c
     return True
-def fmt_refs(lst): return '; '.join(f'{c}'+(f' § {", ".join(map(str,ss))}' if ss else '') for c,ss in lst)
+from common import fmt_refs
 def choose_kr(per):
     """pick per item the candidate consistent with ascending order (greedy, prefer 4-digit canon)."""
     out=[];prev=0

@@ -9,7 +9,7 @@ from paths import WORK as W
 CLS={**{d:'x' for d in '012'},**{d:'a' for d in '68'},**{d:'d' for d in '34579'}}
 XL=set('acemnorsuvwxz')
 _alto={}; _img={}; _ref={}
-def tag(e): return e.tag.split('}')[-1]
+from common import tag
 def lines(p):
     if p in _alto: return _alto[p]
     r=ET.parse(W/f'alto/p{p:03d}.xml').getroot(); L=[]

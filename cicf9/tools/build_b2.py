@@ -19,8 +19,7 @@ def emend(t,col):
             r['used']=True; FNN[0]+=1
             t=t.replace(k,r['corrected']+f'<span class="fn em" data-n="*">Printed: {html.escape(r["printed"])}</span>',1)
     return t.replace('‡','')
-def esc(s): return html.escape(s,quote=False)
-def vi(s): return re.sub(r'VI[°ºo](?![a-z])','VI<span class="ord">o</span>',s)     # item 10: ordinal indicator at render
+from common import esc, vi, boldname, heading, prol
 class Doc:
     def __init__(s): s.fn={}; s.out=[]
 def inl(t,col,doc):
@@ -39,21 +38,6 @@ def ital(lab):        # scan convention: title phrases "de ..." (Trent/Vatican s
     if lab.startswith('(Appendix), tit. '): return '(Appendix), tit. <i>'+lab[17:]+'</i>'   # pt. V Appendix (Gallica p190)
     return DE.sub(lambda m:'<i>'+m[1]+'</i>',lab)
 LIT=re.compile(r'^(tit\. )(?![IVXL]+\b)(.+?)(?=, (?:c\.|n\.)|$)')
-def boldname(t):      # scan convention (Tab. C): in numbered mixed-case headings only the name is bold
-    m=re.match(r'^(\S+ –[ \u00a0])(.*?)((?: \((?:[^()]|\([^()]*\))*\))?)$',t)
-    if not m: return t
-    d=' <span class="nw">'+m[3][1:]+'</span>' if m[3] else ''
-    if re.search('[a-z]',re.sub(r'<span.*','',m[2])): return m[1]+'<b>'+m[2]+'</b>'+d
-    return m[1]+m[2]+d
-    return t
-def heading(t,kind,first):
-    m=re.match(r'^(\S+) – (.*)$',t)
-    num=re.sub(r'\^\d','',m[1]) if m else ''
-    if first: return 'tabtitle'
-    if re.fullmatch(r'[IVX]+',num): return 'h-sec'
-    if re.fullmatch(r'[a-z]\.?|[α-ω]',num) or num in('a-','b-','c-'): return 'h-sub'
-    if re.fullmatch(r'\d+',num): return 'h-num'
-    return 'h-plain'
 def table(kind,sel):
     L=(W/f'src-b2/{kind}.txt').read_text().split('\n')
     doc=Doc(); col=None; out=[]; first=False; pend_cm=None
@@ -179,21 +163,6 @@ def layout(out,kind):
     flush()
     G1='<div class="blk"><h1 class="tabtitle" style="string-set: rhl \'Tabella G\''   # Tab. G gets its own section so its pages carry the G running head
     return (f'<section class="tab sec-{kind}" style="string-set: rhl \'{L_}\', rhr \'{R_}\'">'+'\n'.join(html_)+'</section>').replace(G1,'</section><section class="tab sec-G" style="string-set: rhl \'Tabella G\', rhr \'Tabella materiae omnium fontium\'">'+G1,1)
-def prol():
-    out=['<section class="prol" style="string-set: rhl \'Prolegomena\', rhr \'Prolegomena\'">']; last=None
-    def inl(x): return re.sub(r'\*([^*]+)\*',r'<i>\1</i>',esc(x)).replace(' — ','&#8201;—&#8201;')
-    for l in (W/'src-b1/PROL.txt').read_text().splitlines():
-        tag,_,x=l.partition(' ')
-        if tag=='H': out.append('<h1 class="prolttl">'+'<br>'.join(x.split('|'))+'</h1><div class="shortrule"></div>')
-        elif tag in('P','P~'):
-            # a paragraph that did not end with . or : at a page break continues
-            if last is not None and not re.search(r'[.:]$',out[last][:-4]):
-                out[last]=out[last][:-4]+('' if tag=='P~' else ' ')+inl(x)+'</p>'
-            else: out.append('<p>'+inl(x)+'</p>'); last=len(out)-1
-            if tag=='P~': pass
-        elif tag=='S': out.append(f'<p class="sig">{esc(x)}</p>')
-        elif tag=='@p': pass
-    return '\n'.join(out)+'</section>'
 def toc():
     L=(W/'src-b2/TOC.txt').read_text().split('\n'); out=['<section class="toc" style="string-set: rhl \'Index Tabellarum\', rhr \'Index Tabellarum\'">']
     for l in L:

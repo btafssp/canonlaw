@@ -13,6 +13,8 @@ jobs:
           python-version: "3.12"
       - name: one work folder
         run: cicf9/tools/check_paths.sh
+      - name: no copied helpers
+        run: python cicf9/tools/check_dupes.py
       - name: syntax
         run: |
           python -m py_compile cicf9/tools/*.py
