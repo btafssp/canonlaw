@@ -3,7 +3,7 @@ logs/emendations.tsv: col<TAB>printed<TAB>corrected<TAB>note   (one row per misp
 APPLY=True  -> text shows the corrected form, a footnote 'Printed: …' at the spot, and a Corrigenda page.
 APPLY=False -> text shows the print as is (no footnotes, no Corrigenda)."""
 import pathlib, html
-W=pathlib.Path(__file__).resolve().parent.parent
+from paths import WORK as W
 APPLY=True
 def load():
     rows=[]

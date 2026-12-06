@@ -1,6 +1,7 @@
 #!/bin/bash
 # Adaptive Kraken pool (cap 2, 1 after 11:20), memory-gated; then Tesseract digits one at a time.
-cd ~/scans-work-cicf9 || exit 1
+. "$(dirname "$0")/config.sh"
+cd "$WORK" || exit 1
 LOCK=logs/run_batch.lock
 [ -e "$LOCK" ] && kill -0 "$(cat $LOCK)" 2>/dev/null && { echo "already running"; exit 1; }
 echo $$ > "$LOCK"; trap 'rm -f "$LOCK"' EXIT

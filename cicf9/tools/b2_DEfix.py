@@ -1,7 +1,7 @@
 # generic ref-line repairs for src-b2/D.txt and E.txt (run after b2_D.py and b2_Efix.py); log tag DEfix
 import re
 from pathlib import Path
-W=Path.home()/'scans-work-cicf9'; LOG=[]
+from paths import WORK as W; LOG=[]
 DIG=[(r'\((?=[IVX]+, )([IVX]+), I\)',r'(\1, 1)'),(r'\(([IVX]+), 1I\)',r'(\1, 11)'),(r'\(([IVX]+), (s0|so)\)',r'(\1, 50)'),
  (r'q\. [óo]́?$','q. 6'),(r'q\. 6́$','q. 6'),(r'q\. s$','q. 5'),(r'q\.(\d)',r'q. \1'),(r'q\. (\d+)-$',r'q. \1'),(r'^c\. I, ','c. 1, '),
  (r', xX \(',', X ('),(r'^c\. (\d+),(\d)',r'c. \1, \2'),(r'X \((\w+), (\d+)\.$',r'X (\1, \2)'),(r' \(2\)$',' (?)'),

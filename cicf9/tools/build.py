@@ -2,7 +2,7 @@
 import re, sys, html, pathlib
 sys.path.insert(0,str(pathlib.Path(__file__).resolve().parent)); import corrig
 EMR=corrig.load()
-W=pathlib.Path(__file__).resolve().parent.parent
+from paths import WORK as W, TOOLS, REPO
 PILOT=[1,2,3,4,5,6,27,28,29,30,33,34,229,230,231,232,313,314,315,316]
 SECTIONS=[('prol',[3,4,5,6],'PROLEGOMENA'),('A',[27,28,29,30],'TABELLA A'),('B',[33,34],'TABELLA B'),
           ('D',[229,230,231,232],'TABELLA D'),('F',[313,314,315,316],'INDEX F')]
@@ -96,8 +96,8 @@ def section(kind, pages, rh):
     if pending: out.append(f'<p>{pending}</p>')
     out.append(f'<p class="editorial">[{GAPS[kind]}]</p></section>')
     return '\n'.join(out)
-TITLE=(W/'tools/title.html').read_text()
-CSS=corrig.CSS+(W/'tools/book.css').read_text().replace('FONTDIR',str(W/'fonts'))
+TITLE=(TOOLS/'title.html').read_text()
+CSS=corrig.CSS+(TOOLS/'book.css').read_text().replace('FONTDIR',str(REPO/'fonts'))
 body=[TITLE]+[section(k,p,rh) for k,p,rh in SECTIONS]+[corrig.corrigenda(EMR)]
 doc=f'''<!doctype html><html lang="la"><head><meta charset="utf-8"><title>Codicis Iuris Canonici Fontes, vol. IX: Tabellae (clean text, pilot)</title>
 <meta name="author" content="Iustinianus Card. Serédi (ed.)"><meta name="description" content="Clean-text pilot edition; reflowed, original columns marked in the margin.">

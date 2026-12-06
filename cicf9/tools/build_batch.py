@@ -2,8 +2,8 @@
 -> PDF, plus export/tabella-X-a-b.txt and .tsv.
 usage: build_batch.py out.pdf  SECTION:first_col:last_col:p1-p2 ...   e.g. B:13:140:33-96 C:329:404:191-228"""
 import json, re, sys, html, pathlib
-W=pathlib.Path(__file__).resolve().parent.parent
-sys.path.insert(0,str(W/'tools')); import corrig
+from paths import WORK as W, TOOLS, REPO
+import corrig
 from b1_parse import fmt_refs
 EMR=corrig.load()
 FIX={}; FIXL={}
@@ -83,7 +83,7 @@ def section(kind,c0,c1,pages,txt,tsv):
     return '\n'.join(out)
 if __name__=='__main__':
     outpdf=sys.argv[1]; body=[]; cols=set()
-    TITLE=(W/'tools/title.html').read_text().replace('Clean-text edition (pilot)','Clean-text edition (batch)')
+    TITLE=(TOOLS/'title.html').read_text().replace('Clean-text edition (pilot)','Clean-text edition (batch)')
     body.append(TITLE)
     (W/'export').mkdir(exist_ok=True)
     for spec in sys.argv[2:]:
@@ -95,7 +95,7 @@ if __name__=='__main__':
             f.write('col\timage\theading\tsource\tcanons\tprovisional\n')
             for r in tsv: f.write('\t'.join(map(str,r))+'\n')
     body.append(corrig.corrigenda(EMR,cols))
-    CSS=corrig.CSS+(W/'tools/book.css').read_text().replace('FONTDIR',str(W/'fonts'))+corrig.CSS
+    CSS=corrig.CSS+(TOOLS/'book.css').read_text().replace('FONTDIR',str(REPO/'fonts'))+corrig.CSS
     doc=f'<!doctype html><html lang="la"><head><meta charset="utf-8"><title>Codicis Iuris Canonici Fontes, vol. IX: Tabellae (clean text, batch)</title><style>{CSS}</style></head><body>{"".join(body)}</body></html>'
     (W/'build/batch.html').write_text(doc)
     from weasyprint import HTML

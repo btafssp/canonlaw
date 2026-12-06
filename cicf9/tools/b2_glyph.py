@@ -5,7 +5,7 @@ import xml.etree.ElementTree as ET, pathlib, statistics
 from PIL import Image
 import numpy as np
 from scipy import ndimage
-W=pathlib.Path(__file__).resolve().parent.parent
+from paths import WORK as W
 CLS={**{d:'x' for d in '012'},**{d:'a' for d in '68'},**{d:'d' for d in '34579'}}
 XL=set('acemnorsuvwxz')
 _alto={}; _img={}; _ref={}

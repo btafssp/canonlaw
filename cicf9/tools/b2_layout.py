@@ -2,7 +2,7 @@
 item: dict(where='span'|'L'|'R', col, text, x0,x1,y0,y1, ind (indent from column left), cen (centered), h)
 Column numbers come from the page number (verified against the printed folios in the header)."""
 import json, re, statistics, pathlib
-W=pathlib.Path(__file__).resolve().parent.parent
+from paths import WORK as W
 NUMFIX=str.maketrans({'I':'1','l':'1','|':'1','i':'1','o':'0','O':'0','ó':'6'})
 STAMP=re.compile(r'Vol\.\s*IX|BIBLIOTH|FACUL|CANGN|CANONIQ|DROIT C|INST[IH]T|PA[RE]IS|FINIS')
 RANGES=[('TOC',19,26,None),('A',27,32,1),('B',97,190,141),('D',229,276,405),('E',277,312,501),('F',313,336,573),('G',337,337,621)]

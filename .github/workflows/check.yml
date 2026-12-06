@@ -1,0 +1,19 @@
+name: check
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  tools:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: one work folder
+        run: cicf9/tools/check_paths.sh
+      - name: syntax
+        run: |
+          python -m py_compile cicf9/tools/*.py
+          for f in cicf9/tools/*.sh; do bash -n "$f"; done

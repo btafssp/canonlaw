@@ -2,8 +2,8 @@
 Entries are 'label — can. refs' spread over several lines; refs are canons (ascending) with § paragraphs.
 Rewrites the section in place as 'E label | refs'; logs to logs/b2-autoresolved.tsv (part L)."""
 import re, sys, pathlib
-W=pathlib.Path(__file__).resolve().parent.parent
-sys.path.insert(0,str(W/'tools')); import b2_num as NUM
+from paths import WORK as W
+import b2_num as NUM
 f=W/'src-b2/B.txt'; L=f.read_text().split('\n')
 st=next(i for i,l in enumerate(L) if l.startswith('H V – FONTES EX LIBRIS LITURGICIS'))
 head=L[:st]

@@ -1,7 +1,7 @@
 """Batch 2 exports -> export/b2/ (text per tabella + TSV). Emendations from logs/emendations-b2.tsv applied (‡ marks) as in build_b2.py.
 Run: ~/.venvs/kraken/bin/python tools/export_b2.py"""
 import re,pathlib,csv
-W=pathlib.Path(__file__).resolve().parent.parent; X=W/'export/b2'; X.mkdir(parents=True,exist_ok=True)
+from paths import WORK as W; X=W/'export/b2'; X.mkdir(parents=True,exist_ok=True)
 EM=[r for r in csv.DictReader(open(W/'logs/emendations-b2.tsv'),delimiter='\t')]
 def clean(s): s=re.sub(r'\^\d+','',s); return re.sub(r'\s+',' ',re.sub(r'<[^>]+>','',re.sub(r'\[fn\d+\]','',re.sub(r'VI[°ºo](?![a-z])','VIº',s)))).strip()
 def em(s,col):

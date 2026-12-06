@@ -3,8 +3,8 @@ src-b2/TOC.txt (Index Tabellarum remainder), src/p027-030 + src-b2/A.txt (Tab. A
 src/p229-232 + src-b2/D.txt (Tab. D/E), src/p313-316 + src-b2/F.txt (Index F/G); misprints in logs/emendations-b2.tsv (src marks the spot with ‡).
 usage: build_b1.py OUT.pdf [--only SPEC ...]   SPEC = TOC | B[:c0-c1,c0-c1...] | C[:...]   (default: everything)"""
 import re, sys, html, pathlib
-W=pathlib.Path(__file__).resolve().parent.parent
-sys.path.insert(0,str(W/'tools')); import corrig
+from paths import WORK as W
+import corrig
 def load_em():
     f=W/'logs/emendations-b2.tsv'; rows=[]
     for l in (f.read_text().splitlines()[1:] if f.exists() else []):

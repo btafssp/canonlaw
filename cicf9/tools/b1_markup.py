@@ -1,7 +1,7 @@
 """One-time: b1/pNNN.json + logs/fixes.tsv -> editable markup src-b1/{B,C}.txt (then hand-corrected against the scan).
 Line kinds:  @col N | @p N (scan image) | H text | E label | refs | FN n text | T text (title)   ; leading '?' = needs eye-check"""
 import json,re,sys,pathlib
-W=pathlib.Path(__file__).resolve().parent.parent; sys.path.insert(0,str(W/'tools'))
+from paths import WORK as W
 import build_batch as bb
 from b1_parse import kr_candidates, choose_kr, ok_list, fmt_refs, parse_refs_tess
 STAMP=re.compile(r'^\W*\d*\s*[-–—]\s*Vol\.\s*IX\.?\s*$|BIBLIOTH|FACUL|CANGN|CANONIQ|DROIT C|INST[IH]T|PA[RE]IS')
