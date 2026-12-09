@@ -1,0 +1,12 @@
+# Explicit typographical and omission corrections applied when building concordances.db.
+# Columns: table, direction, cic1983, other, note
+# "other" is a CCEO reference (cic1983_cceo) or a 1917 reference (cic1983_cic1917).
+# These are not guessed by the parser; each is checked against Berljak's other column and/or J. Gray's tables on the PUG site (iuscangreg.it/tavolecomparative.php).
+#
+cic1983_cceo	1990→1983	655	526	Berljak CCEO table L1104 reads "626  654, 655" between CCEO 525 and 527. Corrected to CCEO 526 → 1983 655: the reverse Berljak column already has 1983 655 → CCEO 526, and J. Gray (PUG Comparative Tables, cross_reference_83_90) lists only that pair. CCEO 626 corresponds in Gray to 1983 769; 1983 654 is already mapped to CCEO 462, 469, 531.
+cic1983_cceo	1990→1983	960	720 § 1	Berljak CCEO table L1528 reads "729 § 1  960" between CCEO 719 and 720 §§ 2-3. Corrected to CCEO 720 § 1 → 1983 960, which is already in the reverse Berljak column (1983 960 → CCEO 720 § 1) and agrees with J. Gray (1983 960 and 961 → CCEO 720).
+cic1983_cceo	1990→1983	-	1401	Berljak CCEO table L3088 reads "1041  -" after CCEO 1400, under Naslov XXVII (which begins at CCEO 1401). Treated as CCEO 1401 → no 1983 correspondent. J. Gray lists no 1983 canon for CCEO 1401. (1983 c. 1401, a different text at the start of Book VII, is already recorded in the 1983→1990 column as having no CCEO correspondent.)
+cic1983_cic1917	1917→1983	489	379 §§ 1-2	Berljak 1917 table L570 reads "389 §§ 1-2  489" between 1917 378 and 379 §§ 3-4. Corrected to 1917 379 §§ 1-2 → 1983 489: the reverse Berljak column has 1983 489 → 1917 379, J. Gray has the same pair, and 1917 389 has no 1983 correspondent in Gray (Berljak already records 1983 389 → -).
+cic1983_cceo	1983→1990	1025	758	1983 c. 1025 is skipped in Berljak's 1983→1990 column (1024 then 1026). Added from J. Gray (PUG Comparative Tables, cross_reference_83_90): 1983 1025 → CCEO 758. Gray also maps 1983 1027, 1029, 1031, and 1033 to CCEO 758, as Berljak does for 1027 and 1029.
+cic1983_cic1917	1983→1917	65	44	1983 c. 65 is skipped in Berljak's 1983→1917 column (64 then 66). Added from the reverse Berljak column (1917 44 → 1983 65) and J. Gray (1983 65 → 1917 44).
+cic1983_cic1917	1917→1983	43	57	1917 c. 57 is skipped in Berljak's 1917→1983 column (56 then 58). Added from the reverse Berljak column (1983 43 → 1917 57) and J. Gray (1983 43 → 1917 57).
